@@ -23,8 +23,16 @@ class AdminContactMail extends Mailable
     public function envelope()
     {
         $name = is_object($this->data) ? ($this->data->name ?? 'User') : ($this->data['name'] ?? 'User');
+        $email = is_object($this->data) ? ($this->data->email ?? null) : ($this->data['email'] ?? null);
+        
+        $replyTo = [];
+        if (!empty($email) && filter_var($email, FILTER_VALIDATE_EMAIL)) {
+            $replyTo[] = new \Illuminate\Mail\Mailables\Address($email, $name);
+        }
+
         return new Envelope(
-            subject: '[New Contact Lead] Message from ' . $name . ' | Innovation Trove',
+            subject: '🔔 [New Contact Inquiry] ' . $name . ' — Innovation Trove',
+            replyTo: $replyTo,
         );
     }
 

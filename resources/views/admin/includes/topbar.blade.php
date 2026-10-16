@@ -46,18 +46,25 @@
                             $notifTodayLeads = \App\Models\Lead::whereDate('next_followup_date', \Carbon\Carbon::today())
                                 ->whereNotIn('status', ['Won', 'Lost', 'Junk'])
                                 ->latest()
-                                ->take(4)
+                                ->take(3)
                                 ->get();
 
                             $notifOverdueLeads = \App\Models\Lead::where('next_followup_date', '<', \Carbon\Carbon::today())
                                 ->whereNotIn('status', ['Won', 'Lost', 'Junk'])
                                 ->latest()
-                                ->take(3)
+                                ->take(2)
                                 ->get();
 
+                            $notifRecentQuotes = \App\Models\Enquiry::latest()->take(3)->get();
                             $notifRecentContacts = \App\Models\contact::latest()->take(3)->get();
+
+                            $todayQuotesCount = \App\Models\Enquiry::whereDate('created_at', \Carbon\Carbon::today())->count();
+                            $todayContactsCount = \App\Models\contact::whereDate('created_at', \Carbon\Carbon::today())->count();
                             
-                            $totalNotifCount = $notifTodayLeads->count() + $notifOverdueLeads->count();
+                            $totalNotifCount = $notifTodayLeads->count() + $notifOverdueLeads->count() + $todayQuotesCount + $todayContactsCount;
+                            if ($totalNotifCount === 0) {
+                                $totalNotifCount = min(5, $notifRecentQuotes->count() + $notifRecentContacts->count());
+                            }
                         @endphp
 
                         <li class="dropdown dropdown-notification nav-item">
@@ -67,18 +74,67 @@
                                     <span class="badge badge-pill badge-danger badge-up pulse-animation">{{ $totalNotifCount }}</span>
                                 @endif
                             </a>
-                            <ul class="dropdown-menu dropdown-menu-media dropdown-menu-right shadow-lg" style="width: 360px; border-radius: 12px; border: none;">
+                            <ul class="dropdown-menu dropdown-menu-media dropdown-menu-right shadow-lg" style="width: 380px; border-radius: 12px; border: none;">
                                 <li class="dropdown-menu-header">
-                                    <div class="dropdown-header m-0 p-1" style="background: linear-gradient(135deg, #000279 0%, #4c1d95 100%);">
-                                        <h5 class="white font-weight-bold mb-0">
-                                            {{ $totalNotifCount }} Pending Notifications
-                                        </h5>
-                                        <small class="white-50">Real-time Lead & Inquiry Alerts</small>
+                                    <div class="dropdown-header m-0 p-1" style="background: linear-gradient(135deg, #000279 0%, #2563eb 100%);">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h5 class="white font-weight-bold mb-0">
+                                                <i class="feather icon-bell mr-1"></i> Notifications &amp; Alerts
+                                            </h5>
+                                            <span class="badge badge-warning text-dark font-weight-bold" style="font-size: 11px;">
+                                                {{ $totalNotifCount }} Active
+                                            </span>
+                                        </div>
+                                        <small class="white-50 d-block mt-25">Real-time Website Quotes, Contacts &amp; Leads</small>
                                     </div>
                                 </li>
-                                <li class="scrollable-container media-list" style="max-height: 340px; overflow-y: auto;">
+                                <li class="scrollable-container media-list" style="max-height: 380px; overflow-y: auto;">
                                     
-                                    {{-- TODAY LEADS NOTIFICATIONS --}}
+                                    {{-- RECENT PROJECT QUOTES (/get-quote) --}}
+                                    @foreach($notifRecentQuotes as $nQuote)
+                                        <a class="d-flex justify-content-between border-bottom-light" href="{{ route('admin.inquiries.index', ['tab' => 'quotes']) }}">
+                                            <div class="media d-flex align-items-start p-1" style="background: #f0fdf4;">
+                                                <div class="media-left mr-1">
+                                                    <i class="feather icon-file-text font-medium-5 success"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <div class="d-flex justify-content-between">
+                                                        <h6 class="success media-heading font-weight-bold mb-25">Quote Request: {{ $nQuote->name }}</h6>
+                                                        <small class="text-muted">{{ $nQuote->created_at ? $nQuote->created_at->diffForHumans(null, true) : '' }}</small>
+                                                    </div>
+                                                    <small class="notification-text text-dark font-weight-semibold d-block">
+                                                        {{ $nQuote->service ?? 'Bespoke Software' }} &bull; <i class="feather icon-phone mr-25"></i>{{ $nQuote->phone }}
+                                                    </small>
+                                                    <small class="text-muted d-block text-truncate" style="max-width: 260px;">{{ Str::limit($nQuote->description, 45) }}</small>
+                                                    <span class="badge badge-light-success font-weight-bold mt-25" style="font-size: 10px;">📋 /get-quote lead</span>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    @endforeach
+
+                                    {{-- RECENT CONTACT MESSAGES (/contact-us) --}}
+                                    @foreach($notifRecentContacts as $rContact)
+                                        <a class="d-flex justify-content-between border-bottom-light" href="{{ route('admin.inquiries.index', ['tab' => 'contacts']) }}">
+                                            <div class="media d-flex align-items-start p-1" style="background: #eff6ff;">
+                                                <div class="media-left mr-1">
+                                                    <i class="feather icon-mail font-medium-5 primary"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <div class="d-flex justify-content-between">
+                                                        <h6 class="primary media-heading font-weight-bold mb-25">Contact: {{ $rContact->name }}</h6>
+                                                        <small class="text-muted">{{ $rContact->created_at ? $rContact->created_at->diffForHumans(null, true) : '' }}</small>
+                                                    </div>
+                                                    <small class="notification-text text-dark font-weight-semibold d-block">
+                                                        {{ $rContact->subject ?? 'General Inquiry' }} &bull; <i class="feather icon-phone mr-25"></i>{{ $rContact->phone }}
+                                                    </small>
+                                                    <small class="text-muted d-block text-truncate" style="max-width: 260px;">{{ Str::limit($rContact->message, 45) }}</small>
+                                                    <span class="badge badge-light-primary font-weight-bold mt-25" style="font-size: 10px;">💬 /contact-us lead</span>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    @endforeach
+
+                                    {{-- TODAY SCHEDULED FOLLOW-UP LEADS --}}
                                     @foreach($notifTodayLeads as $nLead)
                                         <a class="d-flex justify-content-between border-bottom-light" href="{{ route('admin.lead.index', ['view' => 'today']) }}">
                                             <div class="media d-flex align-items-start p-1">
@@ -87,8 +143,8 @@
                                                 </div>
                                                 <div class="media-body">
                                                     <h6 class="danger media-heading font-weight-bold mb-25">Follow-up Today: {{ $nLead->name }}</h6>
-                                                    <small class="notification-text text-dark d-block">{{ $nLead->product_campaign }} • Phone: {{ $nLead->phone }}</small>
-                                                    <span class="badge badge-light-danger font-weight-bold p-25 mt-25">📌 Contact Scheduled Today</span>
+                                                    <small class="notification-text text-dark d-block">{{ $nLead->product_campaign }} &bull; Phone: {{ $nLead->phone }}</small>
+                                                    <span class="badge badge-light-danger font-weight-bold mt-25" style="font-size: 10px;">📌 Scheduled Today</span>
                                                 </div>
                                             </div>
                                         </a>
@@ -103,39 +159,27 @@
                                                 </div>
                                                 <div class="media-body">
                                                     <h6 class="warning media-heading font-weight-bold mb-25">Overdue: {{ $oLead->name }}</h6>
-                                                    <small class="notification-text text-dark d-block">{{ $oLead->product_campaign }} • Phone: {{ $oLead->phone }}</small>
-                                                    <span class="badge badge-light-warning font-weight-bold p-25 mt-25">⚠️ Follow-up Overdue</span>
+                                                    <small class="notification-text text-dark d-block">{{ $oLead->product_campaign }} &bull; Phone: {{ $oLead->phone }}</small>
+                                                    <span class="badge badge-light-warning font-weight-bold mt-25" style="font-size: 10px;">⚠️ Follow-up Overdue</span>
                                                 </div>
                                             </div>
                                         </a>
                                     @endforeach
 
-                                    {{-- RECENT CONTACT MESSAGES --}}
-                                    @foreach($notifRecentContacts as $rContact)
-                                        <a class="d-flex justify-content-between border-bottom-light" href="{{ route('admin.dashboard') }}">
-                                            <div class="media d-flex align-items-start p-1">
-                                                <div class="media-left mr-1">
-                                                    <i class="feather icon-mail font-medium-5 primary"></i>
-                                                </div>
-                                                <div class="media-body">
-                                                    <h6 class="primary media-heading font-weight-bold mb-25">Web Inquiry: {{ $rContact->name }}</h6>
-                                                    <small class="notification-text text-muted d-block">{{ Str::limit($rContact->subject ?? $rContact->message ?? 'New contact message', 35) }}</small>
-                                                </div>
-                                            </div>
-                                        </a>
-                                    @endforeach
-
-                                    @if($totalNotifCount == 0 && count($notifRecentContacts) == 0)
-                                        <div class="text-center p-2 text-muted">
+                                    @if($totalNotifCount == 0 && count($notifRecentContacts) == 0 && count($notifRecentQuotes) == 0)
+                                        <div class="text-center p-3 text-muted">
                                             <i class="feather icon-check-circle font-large-1 text-success d-block mb-1"></i>
-                                            All notifications cleared! No pending lead tasks.
+                                            All notifications cleared! No pending inquiries or tasks.
                                         </div>
                                     @endif
 
                                 </li>
-                                <li class="dropdown-menu-footer">
-                                    <a class="dropdown-item p-1 text-center font-weight-bold text-primary" href="{{ route('admin.lead.index') }}">
-                                        View All Lead Notifications & Pipeline ➔
+                                <li class="dropdown-menu-footer p-1 bg-light d-flex justify-content-between">
+                                    <a class="btn btn-sm btn-outline-primary font-weight-bold" href="{{ route('admin.inquiries.index') }}">
+                                        <i class="feather icon-inbox mr-25"></i> All Inquiries
+                                    </a>
+                                    <a class="btn btn-sm btn-primary font-weight-bold" href="{{ route('admin.lead.index') }}">
+                                        <i class="feather icon-phone-call mr-25"></i> Lead CRM ➔
                                     </a>
                                 </li>
                             </ul>

@@ -44,6 +44,23 @@
                 </a>
             </li>
 
+            <!-- Client Inquiries & Quotes -->
+            <li class="nav-item {{ Request::is('admin/inquiries*') ? 'active' : '' }}">
+                <a href="{{ route('admin.inquiries.index') }}">
+                    <i class="feather icon-inbox"></i>
+                    <span class="menu-title">Inquiries &amp; Quotes</span>
+                    @php
+                        $totalInquiriesCount = \App\Models\contact::count() + \App\Models\Enquiry::count();
+                        $todayInquiriesCount = \App\Models\contact::whereDate('created_at', \Carbon\Carbon::today())->count() + \App\Models\Enquiry::whereDate('created_at', \Carbon\Carbon::today())->count();
+                    @endphp
+                    @if($todayInquiriesCount > 0)
+                        <span class="badge badge-warning badge-pill float-right font-weight-bold" title="{{ $todayInquiriesCount }} submitted today">{{ $todayInquiriesCount }} New</span>
+                    @elseif($totalInquiriesCount > 0)
+                        <span class="badge badge-light-primary badge-pill float-right font-weight-bold">{{ $totalInquiriesCount }}</span>
+                    @endif
+                </a>
+            </li>
+
             <!-- AGENCY CORE CONTENT -->
             <li class="navigation-header"><span>AGENCY PORTFOLIO & SERVICES</span></li>
             

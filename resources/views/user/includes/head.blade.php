@@ -6,9 +6,9 @@
 <meta name="publisher" content="Innovation Trove">
 
 @php
-    $defaultTitle = 'Innovation Trove | Custom Software & Web Application Development Company';
-    $defaultDesc = 'Innovation Trove is a premier custom software and web application development company. We deliver scalable bespoke software, mobile apps, SaaS platforms, and dedicated developer teams for clients across the USA, UK, Europe, and India.';
-    $defaultKeywords = 'custom software development company, bespoke software solutions, web application development, SaaS development, mobile app development, hire dedicated developers, offshore IT partner India, Laravel React agency';
+    $defaultTitle = 'Innovation Trove™ | Custom Software & Web Application Development Company';
+    $defaultDesc = 'Innovation Trove™ is a DPIIT recognized startup (Govt. of India) and premier custom software development company. We deliver scalable bespoke software, mobile apps, SaaS platforms, and dedicated developer teams for clients across the USA, UK, Europe, and India.';
+    $defaultKeywords = 'custom software development company, bespoke software solutions, web application development, SaaS development, mobile app development, hire dedicated developers, offshore IT partner India, Laravel React agency, DPIIT recognized startup';
     $metaTitle = View::hasSection('meta_title') ? View::getSection('meta_title') : $defaultTitle;
     $metaDesc = View::hasSection('meta_description') ? View::getSection('meta_description') : $defaultDesc;
     $metaKeywords = View::hasSection('meta_keywords') ? View::getSection('meta_keywords') : $defaultKeywords;
@@ -23,14 +23,14 @@
 
 <!-- Open Graph / Facebook / LinkedIn -->
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Innovation Trove" />
+<meta property="og:site_name" content="Innovation Trove™" />
 <meta property="og:url" content="{{ $canonicalUrl }}" />
 <meta property="og:title" content="{{ $metaTitle }}" />
 <meta property="og:description" content="{{ $metaDesc }}" />
 <meta property="og:image" content="{{ $ogImage }}" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Innovation Trove - Leading Software & Web Solutions Company" />
+<meta property="og:image:alt" content="Innovation Trove™ - Leading Software & Web Solutions Company" />
 <meta property="og:locale" content="en_US" />
 
 <!-- Twitter / X -->
@@ -76,12 +76,15 @@
     {
       "@type": "Organization",
       "@id": "https://innovationtrove.in/#organization",
-      "name": "Innovation Trove",
+      "name": "Innovation Trove™",
+      "legalName": "Innovation Trove LLP",
+      "alternateName": ["Innovation Trove", "ITrove"],
+      "award": "DPIIT Recognized Startup - Ministry of Commerce and Industry, Government of India",
       "url": "https://innovationtrove.in/",
       "logo": "{{ asset('frontend/assets/images/logo/logo.png') }}",
       "email": ["info@innovationtrove.in", "innovationtrove@gmail.com"],
       "telephone": ["+91-9648061515", "+91-9648471515", "+975-17126364"],
-      "description": "Global custom software development, web applications, SaaS platforms, and dedicated engineering team services.",
+      "description": "Global custom software development, web applications, SaaS platforms, and dedicated engineering team services. A DPIIT recognized startup and trademark-applied brand.",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=100089113158762",
         "https://www.instagram.com/innovationtrove/",
@@ -392,5 +395,92 @@
         border-radius: 12px !important;
         border: 1px solid #d8e2fd !important;
         padding: 12px 18px !important;
+    }
+
+    /* ===================================================
+       Corporate Credential Showcase Cards (Body/Footer)
+       =================================================== */
+    .trust-credential-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 26px 22px;
+        transition: all 0.35s ease;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 2, 121, 0.04);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .trust-credential-card:before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: linear-gradient(90deg, #000279, #fb9506);
+        opacity: 0.9;
+    }
+    .trust-credential-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 16px 35px rgba(0, 2, 121, 0.1);
+        border-color: #cbd5e1;
+    }
+    .trust-credential-card .badge-icon-wrap {
+        width: 58px;
+        height: 58px;
+        min-width: 58px;
+        margin-bottom: 16px;
+        transition: transform 0.3s ease;
+    }
+    .trust-credential-card:hover .badge-icon-wrap {
+        transform: scale(1.08);
+    }
+    .trust-credential-card h4 {
+        font-size: 17px;
+        font-weight: 800;
+        color: #000279;
+        margin-bottom: 4px;
+        letter-spacing: -0.2px;
+    }
+    .trust-credential-card .authority-sub {
+        font-size: 11px;
+        font-weight: 700;
+        color: #fb9506;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        display: block;
+        margin-bottom: 10px;
+    }
+    .trust-credential-card p {
+        font-size: 13.5px;
+        line-height: 22px;
+        color: #64748b;
+        margin-bottom: 14px;
+    }
+    .trust-credential-card .verify-link {
+        font-size: 12px;
+        font-weight: 700;
+        color: #000279;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        transition: color 0.2s ease;
+        background: none;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+    }
+    .trust-credential-card .verify-link i {
+        transition: transform 0.2s ease;
+    }
+    .trust-credential-card .verify-link:hover {
+        color: #fb9506;
+    }
+    .trust-credential-card .verify-link:hover i {
+        transform: translateX(4px);
     }
 </style>

@@ -38,16 +38,16 @@
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 content-column">
                 <div class="content-box wow fadeInUp animated" data-wow-delay="00ms" data-wow-duration="1500ms">
-                    <div class="mb-2">
-                        <span class="badge badge-pill px-3 py-2" style="background: rgba(255,255,255,0.18); color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.8px; border: 1px solid rgba(255,255,255,0.35); text-transform: uppercase; backdrop-filter: blur(4px);">
-                            🚀 AGILE SOFTWARE ENGINEERING & DEV TEAMS
+                    <div class="mb-3">
+                        <span class="badge badge-pill px-3 py-2" style="background: rgba(255, 255, 255, 0.16); color: #ffffff; font-size: 11.5px; font-weight: 700; letter-spacing: 0.8px; border: 1px solid rgba(255, 255, 255, 0.32); text-transform: uppercase; backdrop-filter: blur(6px); display: inline-flex; align-items: center;">
+                            <i class="fas fa-award text-warning mr-2"></i> DPIIT RECOGNIZED STARTUP &bull; INNOVATION TROVE™
                         </span>
                     </div>
                     <h1 style="font-size: 36px; line-height: 44px; font-weight: 800; color: #ffffff; margin-bottom: 12px; letter-spacing: -0.3px;">
-                        Engineering Scalable Web, Mobile & SaaS Solutions for Global Visionaries
+                        Engineering Scalable Web, Mobile &amp; SaaS Solutions for Global Visionaries
                     </h1>
                     <p style="font-size: 15px; line-height: 24px; color: rgba(255,255,255,0.92); margin-bottom: 18px; max-width: 540px;">
-                        Partner with an elite IT agency and dedicated development team. We architect custom software, high-performance web platforms, SaaS products, and mobile apps for ambitious startups and established enterprises across the <strong>USA, UK, Europe, and India</strong>.
+                        Partner with <strong>Innovation Trove™</strong>, a Government of India (DPIIT) recognized software engineering firm and dedicated IT partner. We architect custom software, high-performance web platforms, SaaS products, and mobile apps for ambitious startups and enterprises across the <strong>USA, UK, Europe, and India</strong>.
                     </p>
                     <div class="btn-box d-flex flex-wrap align-items-center">
                         <a href="{{ route('get-quote') }}" class="theme-btn btn-ten mr-3 mb-2" style="padding: 11px 26px; font-size: 14px; font-weight: 700;">Hire Developers / Get Quote</a>
@@ -60,8 +60,100 @@
 </section>
 <!-- banner-section end -->
 
+<!-- Corporate Accreditations & Trust Guarantee Showcase -->
+<section class="corporate-credentials-showcase py-5" style="background: #ffffff; border-bottom: 1px solid #edf2f7; position: relative;">
+    <div class="auto-container">
+        <div class="sec-title style-two centred mb-4">
+            <h5 style="color: #fb9506; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">VERIFIED CORPORATE CREDENTIALS</h5>
+            <h2 style="font-size: 32px; font-weight: 800; color: #000279; margin-bottom: 8px;">Official Accreditations &amp; Intellectual Property Protection</h2>
+            <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
+            <p style="max-width: 780px; margin: 0 auto; color: #64748b; font-size: 15px;">
+                We hold our engineering firm to institutional governance standards. From Government of India startup certification to legal trademark protection and bilateral NDAs, your software vision is safe with us.
+            </p>
+        </div>
+
+        <div class="row clearfix align-items-stretch">
+            <!-- Card 1: DPIIT Recognized Startup -->
+            <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                <div class="trust-credential-card wow fadeInUp animated" data-wow-delay="0ms">
+                    <div>
+                        <div class="badge-icon-wrap">
+                            <img src="{{ asset('frontend/assets/images/trust/dpiit-startup-seal.svg') }}" alt="DPIIT Recognized Startup Seal" style="width: 100%; height: 100%;">
+                        </div>
+                        <span class="authority-sub">Govt. of India Certified</span>
+                        <h4>DPIIT Recognized Startup</h4>
+                        <p>Officially certified under the Startup India initiative by the Department for Promotion of Industry and Internal Trade (Ministry of Commerce &amp; Industry).</p>
+                    </div>
+                    <div>
+                        <button type="button" class="verify-link" data-toggle="modal" data-target="#corporateCredentialsModal">
+                            Verify Certificate Details <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Innovation Trove Trademark -->
+            <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                <div class="trust-credential-card wow fadeInUp animated" data-wow-delay="150ms">
+                    <div>
+                        <div class="badge-icon-wrap">
+                            <img src="{{ asset('frontend/assets/images/trust/trademark-seal.svg') }}" alt="Innovation Trove Trademark Seal" style="width: 100%; height: 100%;">
+                        </div>
+                        <span class="authority-sub">Class 42 • Software Engineering</span>
+                        <h4>Innovation Trove™ Brand</h4>
+                        <p>Official Trade Mark Applied entity registered with Controller General of Patents, Designs and Trade Marks (CGPDTM) ensuring legally protected IP rights.</p>
+                    </div>
+                    <div>
+                        <button type="button" class="verify-link" data-toggle="modal" data-target="#corporateCredentialsModal">
+                            View TM Protection Scope <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: 100% Client IP & NDA -->
+            <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                <div class="trust-credential-card wow fadeInUp animated" data-wow-delay="300ms">
+                    <div>
+                        <div class="badge-icon-wrap">
+                            <img src="{{ asset('frontend/assets/images/trust/ip-guarantee-seal.svg') }}" alt="100% IP Security Seal" style="width: 100%; height: 100%;">
+                        </div>
+                        <span class="authority-sub">Zero Vendor Lock-in</span>
+                        <h4>100% Client Code Ownership</h4>
+                        <p>Mutual international NDAs executed before project kickoff. All source code, Git repositories, and architecture diagrams transfer to client upon milestone settlement.</p>
+                    </div>
+                    <div>
+                        <a href="{{ route('contact') }}" class="verify-link">
+                            Request Mutual NDA <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Incorporated LLP & Compliance -->
+            <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                <div class="trust-credential-card wow fadeInUp animated" data-wow-delay="450ms">
+                    <div>
+                        <div class="badge-icon-wrap">
+                            <img src="{{ asset('frontend/assets/images/trust/corporate-llp-seal.svg') }}" alt="Incorporated LLP Seal" style="width: 100%; height: 100%;">
+                        </div>
+                        <span class="authority-sub">MCA &amp; Tax Compliant</span>
+                        <h4>Incorporated Enterprise</h4>
+                        <p>Registered Limited Liability Partnership (LLP) with active GSTIN, verified corporate accounts, and full compliance for cross-border international remittances.</p>
+                    </div>
+                    <div>
+                        <button type="button" class="verify-link" data-toggle="modal" data-target="#corporateCredentialsModal">
+                            View Entity Credentials <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- Trust Stats Bar -->
-<section class="trust-stats-strip py-4" style="background: #ffffff; border-top: 1px solid #edf2f7; border-bottom: 1px solid #edf2f7;">
+<section class="trust-stats-strip py-4" style="background: #f8fafc; border-top: 1px solid #edf2f7; border-bottom: 1px solid #edf2f7;">
     <div class="auto-container">
         <div class="row text-center">
             <div class="col-lg-3 col-6 my-2">
@@ -77,8 +169,8 @@
                 <p style="color: #666; font-size: 14px; font-weight: 600; margin-bottom: 0;">Countries Served (US, UK, EU, IN)</p>
             </div>
             <div class="col-lg-3 col-6 my-2">
-                <h3 style="color: #000279; font-weight: 800; font-size: 36px; margin-bottom: 4px;">24/7</h3>
-                <p style="color: #666; font-size: 14px; font-weight: 600; margin-bottom: 0;">Agile Time-Zone Overlap</p>
+                <h3 style="color: #000279; font-weight: 800; font-size: 36px; margin-bottom: 4px;">100%</h3>
+                <p style="color: #666; font-size: 14px; font-weight: 600; margin-bottom: 0;">Verified Corporate Credentials</p>
             </div>
         </div>
     </div>
@@ -147,27 +239,37 @@
                 <div class="content_block_11">
                     <div class="content-box">
                         <div class="sec-title style-two">
-                            <h5>ABOUT INNOVATION TROVE</h5>
+                            <h5>ABOUT INNOVATION TROVE™</h5>
                             <h2>Your Trusted Technical Partner from Blueprint to Scale</h2>
                             <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
                         </div>
                         <div class="text">
-                            <p>At <strong>Innovation Trove</strong>, we help forward-thinking founders, product managers, and enterprises turn complex business logic into intuitive, high-velocity digital products. Based in India with a global delivery footprint, we combine top-tier technical craft with significant cost advantages for clients across North America, the UK, Europe, and India.</p>
+                            <p>At <strong>Innovation Trove™</strong>, we help forward-thinking founders, product managers, and enterprises turn complex business logic into intuitive, high-velocity digital products. Recognized by the Government of India (DPIIT) and operating with a global delivery footprint, we combine top-tier technical craft with significant cost advantages for clients across North America, the UK, Europe, and India.</p>
                             <p>Whether you need an end-to-end bespoke software build, a dedicated squad of remote Laravel and React developers, or an enterprise ERP to unify multi-location operations, our agile development methodology ensures high reliability, clean architecture, and rapid time-to-market.</p>
                         </div>
                         <div class="row my-4">
-                            <div class="col-sm-6 mb-2">
-                                <h5 style="color: #000279; font-weight: 700; font-size: 16px;"><i class="fas fa-check-circle text-primary mr-2"></i> 100% IP & Code Ownership</h5>
-                                <p style="font-size: 14px; color: #666;">Complete source code handover and documentation from day one.</p>
+                            <div class="col-sm-6 mb-3">
+                                <h5 style="color: #000279; font-weight: 700; font-size: 15px;"><i class="fas fa-certificate text-warning mr-2"></i> DPIIT Recognized Startup</h5>
+                                <p style="font-size: 13.5px; color: #666; margin-bottom: 0;">Certified by Ministry of Commerce &amp; Industry, Govt. of India.</p>
                             </div>
-                            <div class="col-sm-6 mb-2">
-                                <h5 style="color: #000279; font-weight: 700; font-size: 16px;"><i class="fas fa-check-circle text-primary mr-2"></i> Dedicated Tech Leads</h5>
-                                <p style="font-size: 14px; color: #666;">Fluent English project managers and senior architects assigned to your build.</p>
+                            <div class="col-sm-6 mb-3">
+                                <h5 style="color: #000279; font-weight: 700; font-size: 15px;"><i class="fas fa-trademark text-warning mr-2"></i> Trademark Applied Brand</h5>
+                                <p style="font-size: 13.5px; color: #666; margin-bottom: 0;">Innovation Trove™ proprietary IP protection under Class 42.</p>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <h5 style="color: #000279; font-weight: 700; font-size: 15px;"><i class="fas fa-shield-alt text-success mr-2"></i> 100% IP &amp; Code Ownership</h5>
+                                <p style="font-size: 13.5px; color: #666; margin-bottom: 0;">Complete source code handover and documentation from day one.</p>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <h5 style="color: #000279; font-weight: 700; font-size: 15px;"><i class="fas fa-user-check text-primary mr-2"></i> Dedicated Tech Leads</h5>
+                                <p style="font-size: 13.5px; color: #666; margin-bottom: 0;">Senior architects and fluent English project managers assigned to your build.</p>
                             </div>
                         </div>
                         <div class="btn-box">
                             <a href="{{ route('about') }}" class="theme-btn btn-ten mr-3">Know More About Us</a>
-                            <a href="{{ route('get-quote') }}" class="theme-btn btn-seven">Get Free Consultation</a>
+                            <button type="button" class="theme-btn btn-seven" data-toggle="modal" data-target="#corporateCredentialsModal">
+                                <i class="fas fa-award mr-1"></i> View Credentials
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -221,6 +323,143 @@
     </div>
 </section>
 <!-- service-style-five end -->
+
+<!-- Flagship Products Showcase Section -->
+<section class="products-home-showcase py-5" style="background: #f1f5f9; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+    <div class="auto-container py-3">
+        <div class="sec-title style-two centred mb-5">
+            <h5 style="color: #4f46e5; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">FLAGSHIP SOFTWARE SUITE</h5>
+            <h2 style="font-size: 34px; font-weight: 800; color: #000279; margin-bottom: 10px;">Our Trending Proprietary SaaS Products</h2>
+            <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
+            <p style="max-width: 780px; margin: 0 auto; color: #64748b; font-size: 15.5px; line-height: 26px;">
+                Engineered in-house by <strong>Innovation Trove™</strong>, our production-ready cloud software platforms empower education institutions, retail &amp; restaurants, and growing businesses with enterprise automation.
+            </p>
+        </div>
+
+        <div class="row clearfix">
+            <!-- Product 1: ITrove School -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden; background: #ffffff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div style="background: #1e1b4b; padding: 12px 18px; display: flex; align-items: center; justify-content: space-between;">
+                        <span class="badge badge-pill badge-primary font-weight-bold" style="font-size: 10px; letter-spacing: 0.5px; background: #4f46e5;">LARAVEL &bull; 3 FLUTTER APPS</span>
+                        <a href="https://itroveschool.com/" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; font-size: 12px; font-weight: 600;">itroveschool.com <i class="fas fa-external-link-alt ml-1"></i></a>
+                    </div>
+                    <a href="{{ route('products.school') }}" style="display: block; overflow: hidden; background: #ffffff; border-bottom: 1px solid #f1f5f9;">
+                        <img src="{{ asset('frontend/assets/images/products/eschool-ecosystem.jpg') }}" alt="ITrove School Flutter Apps and Laravel Admin Ecosystem" style="width: 100%; height: auto; display: block; transition: transform 0.4s ease;">
+                    </a>
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center mb-2">
+                                <h3 style="font-size: 20px; font-weight: 800; color: #0f172a; margin: 0;">ITrove School</h3>
+                                <span class="badge badge-success ml-2" style="font-size: 10px; background: #10b981;">LIVE</span>
+                            </div>
+                            <p style="font-size: 13.5px; color: #64748b; line-height: 22px; margin-bottom: 15px;">
+                                Complete school management with 3 native Flutter apps (Student, Parent, Teacher) &amp; Laravel admin web dashboard.
+                            </p>
+                            <ul style="font-size: 13px; color: #334155; line-height: 22px; padding-left: 0; list-style: none; margin-bottom: 20px;">
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> 3 Native Flutter Apps (Android &amp; iOS)</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Timed Online Exams with Auto-Scoring</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Multi-Child Profile Switch for Parents</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Online Fees (UPI, Cards &amp; Gateways)</li>
+                            </ul>
+                        </div>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between flex-wrap">
+                            <a href="{{ route('products.school') }}" class="btn btn-sm btn-primary font-weight-bold px-3 py-2" style="background: #4f46e5; border-color: #4f46e5; border-radius: 6px;">
+                                Explore Details <i class="fas fa-arrow-right ml-1"></i>
+                            </a>
+                            <a href="https://itroveschool.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark font-weight-bold px-3 py-2" style="border-radius: 6px;">
+                                Launch App <i class="fas fa-external-link-alt ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: ITrove POS -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden; background: #ffffff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div style="background: #064e3b; padding: 12px 18px; display: flex; align-items: center; justify-content: space-between;">
+                        <span class="badge badge-pill badge-warning font-weight-bold text-dark" style="font-size: 10px; letter-spacing: 0.5px; background: #fb9506; color: #fff !important;">RETAIL &bull; RESTAURANT</span>
+                        <a href="https://itrovepos.com/" target="_blank" rel="noopener noreferrer" style="color: #6ee7b7; font-size: 12px; font-weight: 600;">itrovepos.com <i class="fas fa-external-link-alt ml-1"></i></a>
+                    </div>
+                    <a href="{{ route('products.pos') }}" style="display: block; overflow: hidden; background: #0f172a; border-bottom: 1px solid #1e293b;">
+                        <img src="{{ asset('frontend/assets/images/products/pos-terminal-mockup.svg') }}" alt="ITrove POS Terminal" style="width: 100%; height: auto; display: block; transition: transform 0.4s ease;">
+                    </a>
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center mb-2">
+                                <h3 style="font-size: 20px; font-weight: 800; color: #0f172a; margin: 0;">ITrove POS</h3>
+                                <span class="badge badge-warning text-dark ml-2" style="font-size: 10px; background: #fde047; font-weight: 700;">TRENDING</span>
+                            </div>
+                            <p style="font-size: 13.5px; color: #64748b; line-height: 22px; margin-bottom: 15px;">
+                                Ultra-fast touch point of sale for supermarkets, fashion stores, cafes, and multi-branch restaurant networks.
+                            </p>
+                            <ul style="font-size: 13px; color: #334155; line-height: 22px; padding-left: 0; list-style: none; margin-bottom: 20px;">
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Sub-5-Second High-Speed Checkout</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> 100% Offline Mode with Auto-Sync</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Thermal ESC/POS &amp; WhatsApp Bills</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Kitchen Order Tickets (KOT) &amp; Tables</li>
+                            </ul>
+                        </div>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between flex-wrap">
+                            <a href="{{ route('products.pos') }}" class="btn btn-sm btn-success font-weight-bold px-3 py-2" style="background: #059669; border-color: #059669; border-radius: 6px;">
+                                Explore Details <i class="fas fa-arrow-right ml-1"></i>
+                            </a>
+                            <a href="https://itrovepos.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark font-weight-bold px-3 py-2" style="border-radius: 6px;">
+                                Launch App <i class="fas fa-external-link-alt ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: ITrove Bill -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden; background: #ffffff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div style="background: #1e3a8a; padding: 12px 18px; display: flex; align-items: center; justify-content: space-between;">
+                        <span class="badge badge-pill badge-info font-weight-bold text-white" style="font-size: 10px; letter-spacing: 0.5px; background: #2563eb;">FINTECH &bull; GST BILLING</span>
+                        <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; font-size: 12px; font-weight: 600;">itrovebill.com <i class="fas fa-external-link-alt ml-1"></i></a>
+                    </div>
+                    <a href="{{ route('products.bill') }}" style="display: block; overflow: hidden; background: #ffffff; border-bottom: 1px solid #f1f5f9;">
+                        <img src="{{ asset('frontend/assets/images/products/bill-invoice-mockup.svg') }}" alt="ITrove Bill GST Invoicing" style="width: 100%; height: auto; display: block; transition: transform 0.4s ease;">
+                    </a>
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center mb-2">
+                                <h3 style="font-size: 20px; font-weight: 800; color: #0f172a; margin: 0;">ITrove Bill</h3>
+                                <span class="badge badge-primary ml-2" style="font-size: 10px; background: #2563eb;">POPULAR</span>
+                            </div>
+                            <p style="font-size: 13.5px; color: #64748b; line-height: 22px; margin-bottom: 15px;">
+                                Cloud GST invoicing, instant government E-Way bills, dynamic UPI QR codes, and automated customer ledger tracking.
+                            </p>
+                            <ul style="font-size: 13px; color: #334155; line-height: 22px; padding-left: 0; list-style: none; margin-bottom: 20px;">
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> 15-Second GST Invoicing &amp; Quotations</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Direct NIC Portal E-Way Bills &amp; IRN</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Automated WhatsApp Pay Reminders</li>
+                                <li class="mb-1"><i class="fas fa-check-circle text-success mr-2"></i> Multi-Currency Billing (USD, EUR, INR)</li>
+                            </ul>
+                        </div>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between flex-wrap">
+                            <a href="{{ route('products.bill') }}" class="btn btn-sm btn-primary font-weight-bold px-3 py-2" style="background: #2563eb; border-color: #2563eb; border-radius: 6px;">
+                                Explore Details <i class="fas fa-arrow-right ml-1"></i>
+                            </a>
+                            <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark font-weight-bold px-3 py-2" style="border-radius: 6px;">
+                                Launch App <i class="fas fa-external-link-alt ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <a href="{{ route('products.index') }}" class="theme-btn btn-ten" style="padding: 12px 30px; font-size: 14px;">
+                View All Proprietary Software Products &amp; Architecture <i class="fas fa-arrow-right ml-1"></i>
+            </a>
+        </div>
+    </div>
+</section>
+<!-- Flagship Products Showcase Section End -->
 
 <!-- works-style-three (Agile Delivery Process) -->
 <section class="works-style-three centred">

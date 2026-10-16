@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFDF00"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#996515"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#000279"/>
+      <stop offset="100%" stop-color="#020040"/>
+    </linearGradient>
+    <filter id="badgeShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000279" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  
+  <!-- Outer Gold Wreath / Scallop Ring -->
+  <circle cx="100" cy="100" r="92" fill="url(#navyGrad)" stroke="url(#goldGrad)" stroke-width="5" filter="url(#badgeShadow)"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="100" cy="100" r="76" fill="#010352" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+
+  <!-- Indian Tricolor Subtle Ribbon Arc at Top -->
+  <path d="M 50 48 A 76 76 0 0 1 150 48" fill="none" stroke="#FF9933" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Central Badge Elements -->
+  <!-- Star / Ashoka stylized motif -->
+  <g transform="translate(100, 75)">
+    <circle cx="0" cy="0" r="22" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+    <!-- 8 ray spokes -->
+    <line x1="0" y1="-18" x2="0" y2="18" stroke="#D4AF37" stroke-width="1.5"/>
+    <line x1="-18" y1="0" x2="18" y2="0" stroke="#D4AF37" stroke-width="1.5"/>
+    <line x1="-13" y1="-13" x2="13" y2="13" stroke="#D4AF37" stroke-width="1.5"/>
+    <line x1="-13" y1="13" x2="13" y2="-13" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="7" fill="#FF9933"/>
+    <circle cx="0" cy="0" r="3" fill="#ffffff"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="100" y="116" font-family="'Jost', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="1">DPIIT RECOGNIZED</text>
+  <text x="100" y="132" font-family="'Jost', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFDF00" text-anchor="middle" letter-spacing="1.5">STARTUP INDIA</text>
+  <text x="100" y="147" font-family="'Jost', 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#cbd5e1" text-anchor="middle" letter-spacing="0.8">GOVT. OF INDIA</text>
+  
+  <!-- Bottom Ribbon Stars -->
+  <g fill="#D4AF37" transform="translate(100, 163)">
+    <polygon points="0,-4 1.2,-1 4.5,-1 2,1 3,4 0,2 -3,4 -2,1 -4.5,-1 -1.2,-1" />
+    <polygon points="-16,-4 -14.8,-1 -11.5,-1 -14,1 -13,4 -16,2 -19,4 -18,1 -20.5,-1 -17.2,-1" />
+    <polygon points="16,-4 17.2,-1 20.5,-1 18,1 19,4 16,2 13,4 14,1 11.5,-1 14.8,-1" />
+  </g>
+</svg>

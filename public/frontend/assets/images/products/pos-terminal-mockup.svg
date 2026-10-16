@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="100%" height="100%">
+  <defs>
+    <linearGradient id="posHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="tileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="posDrop" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#022c22" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- POS Terminal Hardware Bezel Frame -->
+  <rect x="15" y="15" width="870" height="550" rx="20" fill="#0b0f19" stroke="#334155" stroke-width="3" filter="url(#posDrop)"/>
+
+  <!-- Top Terminal Status Bar -->
+  <rect x="25" y="25" width="850" height="36" rx="10" fill="url(#posHeader)"/>
+  <g transform="translate(40, 32)">
+    <text x="0" y="16" font-family="'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="900" fill="#ffffff" letter-spacing="0.5">
+      ITrove POS<tspan font-size="10" fill="#fde047">™</tspan>
+    </text>
+    <text x="120" y="17" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#a7f3d0">
+      &#8226; Flagship Store #01 (Terminal A)
+    </text>
+    <!-- Hardware status pills -->
+    <rect x="520" y="2" width="90" height="20" rx="10" fill="rgba(0,0,0,0.2)"/>
+    <circle cx="530" cy="12" r="3.5" fill="#4ade80"/>
+    <text x="568" y="16" font-family="sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">OFFLINE OK</text>
+
+    <rect x="620" y="2" width="90" height="20" rx="10" fill="rgba(0,0,0,0.2)"/>
+    <circle cx="630" cy="12" r="3.5" fill="#38bdf8"/>
+    <text x="668" y="16" font-family="sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">PRINTER ON</text>
+
+    <rect x="720" y="2" width="70" height="20" rx="10" fill="#fb9506"/>
+    <text x="755" y="16" font-family="sans-serif" font-size="9.5" font-weight="800" fill="#ffffff" text-anchor="middle">SHIFT #4</text>
+  </g>
+
+  <!-- Left Side: Category Pills & Product Touch Grid -->
+  <g transform="translate(30, 72)">
+    <!-- Category Tabs -->
+    <rect x="0" y="0" width="85" height="32" rx="8" fill="#10b981"/>
+    <text x="42" y="20" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">All Items</text>
+
+    <rect x="95" y="0" width="85" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="137" y="20" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">Beverages</text>
+
+    <rect x="190" y="0" width="85" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="232" y="20" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">Bakery</text>
+
+    <rect x="285" y="0" width="85" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="327" y="20" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">Grocery</text>
+
+    <rect x="380" y="0" width="85" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="422" y="20" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">Fast Food</text>
+
+    <rect x="475" y="0" width="60" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="505" y="20" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">More</text>
+
+    <!-- Barcode Quick Search Bar -->
+    <rect x="0" y="42" width="535" height="36" rx="8" fill="#1e293b" stroke="#475569"/>
+    <text x="14" y="65" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94a3b8">&#128269; Scan Barcode (EAN-13) or Type Product Name [F2]...</text>
+    <rect x="460" y="48" width="65" height="24" rx="6" fill="#047857"/>
+    <text x="492" y="64" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">SCAN</text>
+
+    <!-- 6 Interactive Touch Product Tiles (2 Rows x 3 Cols) -->
+    <!-- Tile 1 -->
+    <g transform="translate(0, 90)">
+      <rect width="170" height="105" rx="10" fill="url(#tileGrad)" stroke="#334155" stroke-width="1.5"/>
+      <rect x="8" y="8" width="36" height="36" rx="8" fill="#059669"/>
+      <text x="26" y="31" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">&#127828;</text>
+      <text x="52" y="25" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#ffffff">Paneer Burger</text>
+      <text x="52" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Fast Food &#8226; 84 left</text>
+      <text x="12" y="75" font-family="sans-serif" font-size="9" fill="#64748b">SKU: BUR-091</text>
+      <text x="156" y="94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="900" fill="#10b981" text-anchor="end">&#8377;149</text>
+    </g>
+
+    <!-- Tile 2 -->
+    <g transform="translate(182, 90)">
+      <rect width="170" height="105" rx="10" fill="url(#tileGrad)" stroke="#334155" stroke-width="1.5"/>
+      <rect x="8" y="8" width="36" height="36" rx="8" fill="#d97706"/>
+      <text x="26" y="31" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">&#127829;</text>
+      <text x="52" y="25" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#ffffff">Farmhouse Pizza</text>
+      <text x="52" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Breads &#8226; 40 left</text>
+      <text x="12" y="75" font-family="sans-serif" font-size="9" fill="#64748b">SKU: PIZ-104</text>
+      <text x="156" y="94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="900" fill="#10b981" text-anchor="end">&#8377;299</text>
+    </g>
+
+    <!-- Tile 3 -->
+    <g transform="translate(364, 90)">
+      <rect width="170" height="105" rx="10" fill="url(#tileGrad)" stroke="#334155" stroke-width="1.5"/>
+      <rect x="8" y="8" width="36" height="36" rx="8" fill="#2563eb"/>
+      <text x="26" y="31" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">&#9749;</text>
+      <text x="52" y="25" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#ffffff">Cold Brew Mocha</text>
+      <text x="52" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Beverage &#8226; In stock</text>
+      <text x="12" y="75" font-family="sans-serif" font-size="9" fill="#64748b">SKU: BEV-012</text>
+      <text x="156" y="94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="900" fill="#10b981" text-anchor="end">&#8377;120</text>
+    </g>
+
+    <!-- Tile 4 -->
+    <g transform="translate(0, 206)">
+      <rect width="170" height="105" rx="10" fill="url(#tileGrad)" stroke="#334155" stroke-width="1.5"/>
+      <rect x="8" y="8" width="36" height="36" rx="8" fill="#7c3aed"/>
+      <text x="26" y="31" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">&#129367;</text>
+      <text x="52" y="25" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#ffffff">Greek Salad Bowl</text>
+      <text x="52" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Healthy &#8226; Fresh</text>
+      <text x="12" y="75" font-family="sans-serif" font-size="9" fill="#64748b">SKU: SAL-202</text>
+      <text x="156" y="94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="900" fill="#10b981" text-anchor="end">&#8377;180</text>
+    </g>
+
+    <!-- Tile 5 -->
+    <g transform="translate(182, 206)">
+      <rect width="170" height="105" rx="10" fill="url(#tileGrad)" stroke="#334155" stroke-width="1.5"/>
+      <rect x="8" y="8" width="36" height="36" rx="8" fill="#db2777"/>
+      <text x="26" y="31" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">&#127856;</text>
+      <text x="52" y="25" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#ffffff">Choco Truffle Cake</text>
+      <text x="52" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Dessert &#8226; 19 left</text>
+      <text x="12" y="75" font-family="sans-serif" font-size="9" fill="#64748b">SKU: CAK-451</text>
+      <text x="156" y="94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="900" fill="#10b981" text-anchor="end">&#8377;85</text>
+    </g>
+
+    <!-- Tile 6 -->
+    <g transform="translate(364, 206)">
+      <rect width="170" height="105" rx="10" fill="url(#tileGrad)" stroke="#334155" stroke-width="1.5"/>
+      <rect x="8" y="8" width="36" height="36" rx="8" fill="#dc2626"/>
+      <text x="26" y="31" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">&#127839;</text>
+      <text x="52" y="25" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#ffffff">Peri Peri Fries</text>
+      <text x="52" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Side Dish &#8226; Hot</text>
+      <text x="12" y="75" font-family="sans-serif" font-size="9" fill="#64748b">SKU: FRI-033</text>
+      <text x="156" y="94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="900" fill="#10b981" text-anchor="end">&#8377;110</text>
+    </g>
+
+    <!-- Bottom Quick Action Keys Strip -->
+    <g transform="translate(0, 322)">
+      <rect width="534" height="42" rx="8" fill="#1e293b"/>
+      <rect x="8" y="7" width="85" height="28" rx="6" fill="#334155"/>
+      <text x="50" y="25" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">[F4] HOLD</text>
+
+      <rect x="100" y="7" width="95" height="28" rx="6" fill="#334155"/>
+      <text x="147" y="25" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">[F6] DISCOUNT</text>
+
+      <rect x="202" y="7" width="95" height="28" rx="6" fill="#334155"/>
+      <text x="249" y="25" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">[F8] RECALL</text>
+
+      <rect x="304" y="7" width="105" height="28" rx="6" fill="#4f46e5"/>
+      <text x="356" y="25" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">[KOT] KITCHEN</text>
+
+      <rect x="416" y="7" width="110" height="28" rx="6" fill="#ea580c"/>
+      <text x="471" y="25" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">[F12] REFUND</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Order Cart & Instant Checkout -->
+  <g transform="translate(585, 72)">
+    <rect width="290" height="480" rx="12" fill="#ffffff"/>
+
+    <!-- Order Header -->
+    <rect width="290" height="42" rx="12" fill="#f8fafc"/>
+    <text x="16" y="26" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#0f172a">Active Order #1049</text>
+    <rect x="195" y="10" width="80" height="22" rx="6" fill="#dcfce7"/>
+    <text x="235" y="25" font-family="sans-serif" font-size="10" font-weight="800" fill="#15803d" text-anchor="middle">Table T-04</text>
+    <line x1="0" y1="42" x2="290" y2="42" stroke="#e2e8f0"/>
+
+    <!-- Cart Item 1 -->
+    <g transform="translate(16, 52)">
+      <text x="0" y="14" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1e293b">1x Paneer Burger</text>
+      <text x="0" y="28" font-family="sans-serif" font-size="10" fill="#64748b">Extra Cheese &#8226; Spicy Dip</text>
+      <text x="258" y="18" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#0f172a" text-anchor="end">&#8377;149.00</text>
+    </g>
+    <line x1="16" y1="92" x2="274" y2="92" stroke="#f1f5f9"/>
+
+    <!-- Cart Item 2 -->
+    <g transform="translate(16, 102)">
+      <text x="0" y="14" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1e293b">1x Farmhouse Pizza (M)</text>
+      <text x="0" y="28" font-family="sans-serif" font-size="10" fill="#64748b">Thin Crust &#8226; Olive Topping</text>
+      <text x="258" y="18" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#0f172a" text-anchor="end">&#8377;299.00</text>
+    </g>
+    <line x1="16" y1="142" x2="274" y2="142" stroke="#f1f5f9"/>
+
+    <!-- Cart Item 3 -->
+    <g transform="translate(16, 152)">
+      <text x="0" y="14" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1e293b">2x Cold Brew Mocha</text>
+      <text x="0" y="28" font-family="sans-serif" font-size="10" fill="#64748b">Sugar-free &#8226; Oat Milk</text>
+      <text x="258" y="18" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#0f172a" text-anchor="end">&#8377;240.00</text>
+    </g>
+    <line x1="16" y1="192" x2="274" y2="192" stroke="#f1f5f9"/>
+
+    <!-- Cart Calculation Box -->
+    <g transform="translate(16, 206)">
+      <text x="0" y="14" font-family="sans-serif" font-size="11" fill="#64748b">Items Subtotal (4 items)</text>
+      <text x="258" y="14" font-family="sans-serif" font-size="11" font-weight="600" fill="#334155" text-anchor="end">&#8377;688.00</text>
+
+      <text x="0" y="32" font-family="sans-serif" font-size="11" fill="#64748b">GST @ 5% (CGST 2.5% + SGST 2.5%)</text>
+      <text x="258" y="32" font-family="sans-serif" font-size="11" font-weight="600" fill="#334155" text-anchor="end">&#8377;34.40</text>
+
+      <text x="0" y="50" font-family="sans-serif" font-size="11" fill="#15803d">Loyalty Points Discount (200 pts)</text>
+      <text x="258" y="50" font-family="sans-serif" font-size="11" font-weight="700" fill="#15803d" text-anchor="end">-&#8377;20.00</text>
+
+      <!-- Grand Total Highlight -->
+      <rect x="-8" y="62" width="274" height="48" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+      <text x="6" y="86" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#166534">PAYABLE TOTAL</text>
+      <text x="254" y="94" font-family="'Segoe UI', sans-serif" font-size="22" font-weight="900" fill="#15803d" text-anchor="end">&#8377;702.40</text>
+    </g>
+
+    <!-- Cash & UPI Fast Buttons -->
+    <g transform="translate(16, 335)">
+      <rect x="0" y="0" width="124" height="38" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="62" y="24" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#334155" text-anchor="middle">&#128181; CASH [F9]</text>
+
+      <rect x="134" y="0" width="124" height="38" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="196" y="24" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1d4ed8" text-anchor="middle">&#128241; UPI QR [F10]</text>
+    </g>
+
+    <!-- Complete & Print Bill -->
+    <g transform="translate(16, 385)">
+      <rect width="258" height="48" rx="10" fill="#059669"/>
+      <text x="129" y="30" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="900" fill="#ffffff" letter-spacing="0.5" text-anchor="middle">
+        CHARGE &#8377;702.40 &amp; PRINT [ENTER]
+      </text>
+    </g>
+    <!-- Paperless WhatsApp bill link -->
+    <text x="145" y="454" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600" fill="#047857" text-anchor="middle">
+      &#10003; Automated WhatsApp Slip Enabled
+    </text>
+  </g>
+</svg>

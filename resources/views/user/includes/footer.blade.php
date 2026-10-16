@@ -10,7 +10,7 @@
                         </div>
                         <div class="widget-content">
                             <p style="color: #cfd8dc; line-height: 24px; margin-bottom: 20px;">
-                                <strong>Innovation Trove</strong> is an agile software development company engineering custom web applications, SaaS platforms, mobile solutions, and enterprise ERPs for forward-thinking businesses across the <strong>USA, UK, Europe, and India</strong>.
+                                <strong>Innovation Trove™</strong> is an agile, Government of India (DPIIT) recognized software engineering company designing bespoke web applications, SaaS platforms, mobile solutions, and enterprise ERPs for forward-thinking businesses across the <strong>USA, UK, Europe, and India</strong>.
                             </p>
                             <ul class="info-list clearfix">
                                 <li>
@@ -44,15 +44,16 @@
                 <div class="col-lg-2 col-md-6 col-sm-12 footer-column">
                     <div class="footer-widget links-widget">
                         <div class="widget-title">
-                            <h3>Quick Links</h3>
+                            <h3>Flagship Products</h3>
                         </div>
                         <div class="widget-content">
                             <ul class="links-list clearfix">
+                                <li><a href="{{ route('products.index') }}" style="color: #fb9506; font-weight: 600;">All Products Suite</a></li>
+                                <li><a href="{{ route('products.school') }}">ITrove School (ERP)</a></li>
+                                <li><a href="{{ route('products.pos') }}">ITrove POS (Retail/Dine)</a></li>
+                                <li><a href="{{ route('products.bill') }}">ITrove Bill (GST Invoicing)</a></li>
                                 <li><a href="{{ route('about') }}">About Innovation Trove</a></li>
                                 <li><a href="{{ route('works') }}">Portfolio & Case Studies</a></li>
-                                <li><a href="{{ route('services') }}">All IT Services</a></li>
-                                <li><a href="{{ route('get-quote') }}">Hire Dedicated Developers</a></li>
-                                <li><a href="{{ route('contact') }}">Contact Our Engineers</a></li>
                                 <li><a href="{{ route('privacy-policy') }}">Privacy Policy</a></li>
                                 <li><a href="{{ route('terms-of-service') }}">Terms of Service</a></li>
                             </ul>
@@ -97,15 +98,50 @@
             </div>
         </div>
 
+        <!-- Corporate Trust & Accreditations Badges Strip -->
+        <div class="footer-trust-strip py-3 my-4" style="background: rgba(255, 255, 255, 0.04); border-top: 1px solid rgba(255, 255, 255, 0.08); border-bottom: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px;">
+            <div class="row align-items-center">
+                <div class="col-lg-3 col-md-6 col-6 my-2 text-center text-lg-left d-flex align-items-center justify-content-center justify-content-lg-start pl-lg-4">
+                    <img src="{{ asset('frontend/assets/images/trust/dpiit-startup-seal.svg') }}" alt="DPIIT Recognized Startup" style="width: 38px; height: 38px;" class="mr-2">
+                    <div style="line-height: 1.25; text-align: left;">
+                        <span class="d-block text-white font-weight-bold" style="font-size: 12px; letter-spacing: 0.3px;">DPIIT RECOGNIZED</span>
+                        <small style="color: #94a3b8; font-size: 11px;">Govt. of India Startup</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6 my-2 text-center text-lg-left d-flex align-items-center justify-content-center justify-content-lg-start">
+                    <img src="{{ asset('frontend/assets/images/trust/trademark-seal.svg') }}" alt="Innovation Trove Trademark" style="width: 38px; height: 38px;" class="mr-2">
+                    <div style="line-height: 1.25; text-align: left;">
+                        <span class="d-block text-white font-weight-bold" style="font-size: 12px; letter-spacing: 0.3px;">INNOVATION TROVE™</span>
+                        <small style="color: #94a3b8; font-size: 11px;">Trademark Applied (Cl. 42)</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6 my-2 text-center text-lg-left d-flex align-items-center justify-content-center justify-content-lg-start">
+                    <img src="{{ asset('frontend/assets/images/trust/ip-guarantee-seal.svg') }}" alt="100% IP Security" style="width: 38px; height: 38px;" class="mr-2">
+                    <div style="line-height: 1.25; text-align: left;">
+                        <span class="d-block text-white font-weight-bold" style="font-size: 12px; letter-spacing: 0.3px;">100% IP &amp; NDA SECURE</span>
+                        <small style="color: #94a3b8; font-size: 11px;">Zero Vendor Lock-in</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6 my-2 text-center text-lg-right pr-lg-4">
+                    <button type="button" class="btn btn-outline-warning btn-sm" data-toggle="modal" data-target="#corporateCredentialsModal" style="border-radius: 8px; font-size: 12px; padding: 6px 16px; font-weight: 700;">
+                        <i class="fas fa-certificate mr-1"></i> View Accreditations
+                    </button>
+                </div>
+            </div>
+        </div>
+
         <div class="footer-bottom">
             <div class="bottom-inner d-flex justify-content-between align-items-center flex-wrap">
                 <figure class="footer-logo">
-                    <a href="{{ route('home') }}">
-                        <img src="{{ asset('frontend/assets/images/logo/logo6.png') }}" alt="Innovation Trove">
+                    <a href="{{ route('home') }}" title="Innovation Trove™">
+                        <img src="{{ asset('frontend/assets/images/logo/logo6.png') }}" alt="Innovation Trove™">
                     </a>
                 </figure>
                 <div class="copyright">
-                    <p>Copyright &copy; {{ date('Y') }} <a href="{{ route('home') }}">Innovation Trove LLP</a>. All Rights Reserved. Enterprise Software & Web Development.</p>
+                    <p>Copyright &copy; {{ date('Y') }} <a href="{{ route('home') }}">Innovation Trove™ LLP</a>. All Rights Reserved. A DPIIT Recognized Startup (Govt. of India). Enterprise Software &amp; Web Development.</p>
                 </div>
                 <ul class="social-links clearfix">
                     <li><a href="https://www.facebook.com/profile.php?id=100089113158762" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
@@ -117,3 +153,6 @@
         </div>
     </div>
 </footer>
+
+<!-- Corporate Credentials Modal Include -->
+@include('user.includes.credentials-modal')

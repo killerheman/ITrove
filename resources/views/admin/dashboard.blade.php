@@ -230,47 +230,143 @@
 
         <!-- Tables Section -->
         <div class="row">
-            <!-- Recent Inquiries -->
+            <!-- Recent Inquiries & Quotes -->
             <div class="col-lg-7 col-12">
                 <div class="card shadow-sm" style="border-radius: 12px;">
-                    <div class="card-header border-bottom d-flex justify-content-between align-items-center">
-                        <h4 class="card-title mb-0" style="font-weight: 700; color: #1c2d52;">
-                            <i class="feather icon-inbox mr-1 text-primary"></i> Recent Client Inquiries
-                        </h4>
-                        <span class="badge badge-light-primary font-weight-bold">Latest 5</span>
+                    <div class="card-header border-bottom d-flex justify-content-between align-items-center flex-wrap">
+                        <div class="d-flex align-items-center">
+                            <h4 class="card-title mb-0 mr-2" style="font-weight: 700; color: #1c2d52;">
+                                <i class="feather icon-inbox mr-1 text-primary"></i> Client Inquiries &amp; Quotes
+                            </h4>
+                            <span class="badge badge-light-primary font-weight-bold">
+                                {{ ($stats['contacts'] ?? 0) + ($stats['enquiries'] ?? 0) }} Total
+                            </span>
+                        </div>
+                        <div class="mt-1 mt-sm-0">
+                            <a href="{{ route('admin.inquiries.index') }}" class="btn btn-sm btn-primary font-weight-bold">
+                                View Full Inquiries Hub <i class="feather icon-arrow-right ml-25"></i>
+                            </a>
+                        </div>
                     </div>
                     <div class="card-body pt-2">
-                        <div class="table-responsive">
-                            <table class="table table-hover table-dashboard mb-0">
-                                <thead>
-                                    <tr>
-                                        <th>Sender</th>
-                                        <th>Phone</th>
-                                        <th>Subject</th>
-                                        <th>Date</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    @forelse($recentContacts as $contact)
-                                        <tr>
-                                            <td>
-                                                <div class="font-weight-bold text-dark">{{ $contact->name }}</div>
-                                                <small class="text-muted">{{ $contact->email }}</small>
-                                            </td>
-                                            <td><small class="font-weight-semibold">{{ $contact->phone }}</small></td>
-                                            <td><span class="badge badge-light-info">{{ Str::limit($contact->subject, 20) }}</span></td>
-                                            <td><small class="text-muted">{{ $contact->created_at ? $contact->created_at->format('d M, Y') : 'Recent' }}</small></td>
-                                        </tr>
-                                    @empty
-                                        <tr>
-                                            <td colspan="4" class="text-center text-muted py-3">
-                                                <i class="feather icon-check-circle text-success font-large-1 d-block mb-1"></i>
-                                                All inquiries handled. No new incoming messages.
-                                            </td>
-                                        </tr>
-                                    @endforelse
-                                </tbody>
-                            </table>
+                        <ul class="nav nav-tabs nav-fill mb-2" id="dashInquiryTabs" role="tablist">
+                            <li class="nav-item">
+                                <a class="nav-link active font-weight-bold" id="dash-contacts-tab" data-toggle="tab" href="#dashContacts" role="tab" style="font-size: 13px;">
+                                    <i class="feather icon-mail mr-25"></i> Contact Messages ({{ count($recentContacts) }})
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link font-weight-bold" id="dash-quotes-tab" data-toggle="tab" href="#dashQuotes" role="tab" style="font-size: 13px;">
+                                    <i class="feather icon-file-text mr-25"></i> Quote Requests ({{ count($recentEnquiries) }})
+                                </a>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content" id="dashInquiryTabContent">
+                            <!-- Contact Messages Tab -->
+                            <div class="tab-pane fade show active" id="dashContacts" role="tabpanel">
+                                <div class="table-responsive">
+                                    <table class="table table-hover table-dashboard mb-0">
+                                        <thead>
+                                            <tr>
+                                                <th>Sender</th>
+                                                <th>Phone / WhatsApp</th>
+                                                <th>Subject</th>
+                                                <th>Date</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            @forelse($recentContacts as $contact)
+                                                @php
+                                                    $cleanPhone = preg_replace('/[^0-9]/', '', $contact->phone ?? '');
+                                                    if (strlen($cleanPhone) === 10) { $cleanPhone = '91' . $cleanPhone; }
+                                                    $waText = rawurlencode("Hi {$contact->name}, regarding your inquiry with Innovation Trove...");
+                                                    $waUrl = "https://wa.me/{$cleanPhone}?text={$waText}";
+                                                @endphp
+                                                <tr>
+                                                    <td>
+                                                        <div class="font-weight-bold text-dark">{{ $contact->name }}</div>
+                                                        <small class="text-muted"><a href="mailto:{{ $contact->email }}" class="text-muted">{{ $contact->email }}</a></small>
+                                                    </td>
+                                                    <td>
+                                                        <small class="font-weight-semibold d-block">{{ $contact->phone }}</small>
+                                                        @if(!empty($cleanPhone))
+                                                            <a href="{{ $waUrl }}" target="_blank" rel="noopener" class="badge badge-light-success font-weight-bold">
+                                                                <i class="feather icon-message-circle mr-25"></i> WhatsApp
+                                                            </a>
+                                                        @endif
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge badge-light-info">{{ Str::limit($contact->subject ?? 'Inquiry', 18) }}</span>
+                                                    </td>
+                                                    <td>
+                                                        <small class="text-muted">{{ $contact->created_at ? $contact->created_at->format('d M, Y') : 'Recent' }}</small>
+                                                    </td>
+                                                </tr>
+                                            @empty
+                                                <tr>
+                                                    <td colspan="4" class="text-center text-muted py-3">
+                                                        <i class="feather icon-check-circle text-success font-large-1 d-block mb-1"></i>
+                                                        No contact messages submitted yet.
+                                                    </td>
+                                                </tr>
+                                            @endforelse
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Quote Requests Tab -->
+                            <div class="tab-pane fade" id="dashQuotes" role="tabpanel">
+                                <div class="table-responsive">
+                                    <table class="table table-hover table-dashboard mb-0">
+                                        <thead>
+                                            <tr>
+                                                <th>Client</th>
+                                                <th>Service Needed</th>
+                                                <th>Scope Snippet</th>
+                                                <th>Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            @forelse($recentEnquiries as $enquiry)
+                                                @php
+                                                    $cleanPhone = preg_replace('/[^0-9]/', '', $enquiry->phone ?? '');
+                                                    if (strlen($cleanPhone) === 10) { $cleanPhone = '91' . $cleanPhone; }
+                                                    $waText = rawurlencode("Hi {$enquiry->name}, regarding your project quote for {$enquiry->service} with Innovation Trove...");
+                                                    $waUrl = "https://wa.me/{$cleanPhone}?text={$waText}";
+                                                @endphp
+                                                <tr>
+                                                    <td>
+                                                        <div class="font-weight-bold text-dark">{{ $enquiry->name }}</div>
+                                                        <small class="text-muted">{{ $enquiry->email }}</small>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge badge-light-success font-weight-bold">{{ $enquiry->service ?? 'Bespoke' }}</span>
+                                                    </td>
+                                                    <td style="max-width: 220px;">
+                                                        <small class="text-muted d-block text-truncate">{{ Str::limit($enquiry->description, 50) }}</small>
+                                                    </td>
+                                                    <td>
+                                                        @if(!empty($cleanPhone))
+                                                            <a href="{{ $waUrl }}" target="_blank" rel="noopener" class="btn btn-xs btn-success font-weight-bold">
+                                                                <i class="feather icon-message-circle mr-25"></i> WhatsApp
+                                                            </a>
+                                                        @endif
+                                                    </td>
+                                                </tr>
+                                            @empty
+                                                <tr>
+                                                    <td colspan="4" class="text-center text-muted py-3">
+                                                        <i class="feather icon-check-circle text-success font-large-1 d-block mb-1"></i>
+                                                        No quote requests submitted yet.
+                                                    </td>
+                                                </tr>
+                                            @endforelse
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>

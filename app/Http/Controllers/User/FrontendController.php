@@ -10,6 +10,8 @@ use App\Models\Service;
 use App\Models\Blog;
 use App\Models\Enquiry;
 use App\Models\Work;
+use App\Models\Lead;
+use Carbon\Carbon;
 use Illuminate\Http\Request;
 use Intervention\Image\ImageManagerStatic as Image;
 use App\Mail\UserContactMail;
@@ -53,11 +55,37 @@ class FrontendController extends Controller
            'message'=>$request->message
         ]);
 
+        // Auto-sync as Hot Lead for Admin Panel Notifications and CRM Pipeline
+        try {
+            Lead::create([
+                'name' => $request->name,
+                'phone' => $request->phone,
+                'email' => $request->email,
+                'product_campaign' => 'Web Contact: ' . ($request->subject ?? 'General Inquiry'),
+                'lead_source' => 'Website Contact Us (/contact-us)',
+                'status' => 'New',
+                'priority' => 'Hot',
+                'notes' => "Subject: " . ($request->subject ?? 'General Inquiry') . "\nMessage: " . $request->message,
+                'next_followup_date' => Carbon::now(),
+            ]);
+        } catch (\Throwable $e) {
+            Log::error('Lead auto-sync from contact error: ' . $e->getMessage());
+        }
+
+        // Send Email Notification to info@innovationtrove.in with softpromani@gmail.com in CC
+        try {
+            Mail::to('info@innovationtrove.in')
+                ->cc('softpromani@gmail.com')
+                ->send(new AdminContactMail($data));
+        } catch (\Throwable $e) {
+            Log::error('Admin contact mail error: ' . $e->getMessage());
+        }
+
+        // Send confirmation email to client
         try {
             Mail::to($request->email)->send(new UserContactMail($data));
-            Mail::to('sharmahcool5@gmail.com')->send(new AdminContactMail($data));
         } catch (\Throwable $e) {
-            Log::error('Contact form mail error: ' . $e->getMessage());
+            Log::error('User contact confirmation mail error: ' . $e->getMessage());
         }
 
         if($data) {
@@ -90,11 +118,37 @@ class FrontendController extends Controller
            'description'=>$request->description,
         ]);
 
+        // Auto-sync as Hot Lead for Admin Panel Notifications and CRM Pipeline
+        try {
+            Lead::create([
+                'name' => $request->name,
+                'phone' => $request->phone,
+                'email' => $request->email,
+                'product_campaign' => 'Project Quote: ' . ($request->service ?? 'Custom Software Build'),
+                'lead_source' => 'Website Get Quote (/get-quote)',
+                'status' => 'New',
+                'priority' => 'Hot',
+                'notes' => "Service Needed: " . ($request->service ?? 'Bespoke Software') . "\nProject Scope: " . $request->description,
+                'next_followup_date' => Carbon::now(),
+            ]);
+        } catch (\Throwable $e) {
+            Log::error('Lead auto-sync from quote error: ' . $e->getMessage());
+        }
+
+        // Send Email Notification to info@innovationtrove.in with softpromani@gmail.com in CC
+        try {
+            Mail::to('info@innovationtrove.in')
+                ->cc('softpromani@gmail.com')
+                ->send(new AdminQuoteMail($data));
+        } catch (\Throwable $e) {
+            Log::error('Admin quote mail error: ' . $e->getMessage());
+        }
+
+        // Send confirmation email to client
         try {
             Mail::to($request->email)->send(new SendQuoteMail($data));
-            Mail::to('sharmahcool5@gmail.com')->send(new AdminQuoteMail($data));
         } catch (\Throwable $e) {
-            Log::error('Quote form mail error: ' . $e->getMessage());
+            Log::error('User quote confirmation mail error: ' . $e->getMessage());
         }
 
         if($data) {
@@ -141,6 +195,26 @@ class FrontendController extends Controller
     public function about(){
         return view('user.about');
     }
+
+    public function products()
+    {
+        return view('user.products.index');
+    }
+
+    public function productSchool()
+    {
+        return view('user.products.school');
+    }
+
+    public function productPos()
+    {
+        return view('user.products.pos');
+    }
+
+    public function productBill()
+    {
+        return view('user.products.bill');
+    }
     // News letter
     public function news_letter(Request $request){
         $validate=$request->validate([
@@ -156,13 +230,20 @@ class FrontendController extends Controller
 
         try {
             Mail::to($request->email)->send(new NewsLetterMail($data));
-            Mail::to('sharmahcool5@gmail.com')->send(new AdminContactMail((object)[
-                'name' => 'Newsletter Subscriber',
-                'email' => $request->email,
-                'phone' => 'N/A',
-                'subject' => 'New Newsletter Subscription',
-                'message' => 'New subscriber: ' . $request->email,
-            ]));
+        } catch (\Throwable $e) {
+            Log::error('User newsletter mail error: ' . $e->getMessage());
+        }
+
+        try {
+            Mail::to('info@innovationtrove.in')
+                ->cc('softpromani@gmail.com')
+                ->send(new AdminContactMail((object)[
+                    'name' => 'Newsletter Subscriber',
+                    'email' => $request->email,
+                    'phone' => 'N/A',
+                    'subject' => 'New Newsletter Subscription',
+                    'message' => 'New subscriber: ' . $request->email,
+                ]));
         } catch (\Throwable $e) {
             Log::error('Newsletter mail error: ' . $e->getMessage());
         }

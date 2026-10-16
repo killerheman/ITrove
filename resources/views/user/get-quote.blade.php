@@ -93,7 +93,7 @@
                             <div class="col-lg-12 col-md-12 col-sm-12 form-group message-btn text-center mt-3">
                                 <button class="theme-btn btn-seven" type="submit" name="submit-form">Send Quote Request</button>
                                 <p class="mt-2 mb-0 text-muted" style="font-size: 13px;">
-                                    <i class="fas fa-shield-alt text-success mr-1"></i> Strictly confidential &bull; 100% Free Architectural Scoping &bull; NDA Guaranteed
+                                    <i class="fas fa-shield-alt text-success mr-1"></i> Strictly Confidential &bull; Signed NDA Guaranteed &bull; DPIIT Recognized Startup (Govt. of India) &bull; Innovation Trove™
                                 </p>
                             </div>
                         </div>

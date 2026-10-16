@@ -1,4 +1,35 @@
 <!-- main header -->
+<style>
+    /* Ensure header-style-six background seamlessly spans the entire navbar without white gap */
+    .header-style-six .header-lower:before {
+        width: calc(100% - 200px) !important;
+        border-bottom-right-radius: 30px;
+        z-index: -1;
+    }
+    .header-style-six .main-menu .navigation > li {
+        margin: 0px 9px !important;
+    }
+    .header-style-six .main-menu .navigation > li > a {
+        font-size: 15px !important;
+        padding-right: 14px !important;
+    }
+    .header-style-six .main-menu .navigation > li.dropdown > a:before {
+        right: 0px !important;
+    }
+    /* Solid, crisp sticky header */
+    .fixed-header .sticky-header {
+        opacity: 1 !important;
+        background: #3b0764 !important;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
+    }
+    .sticky-header .main-menu .navigation > li {
+        margin: 0px 9px !important;
+    }
+    .sticky-header .main-menu .navigation > li > a {
+        font-size: 15px !important;
+        color: #ffffff !important;
+    }
+</style>
 <header class="main-header header-style-six">
     <!-- header-lower -->
     <div class="header-lower">
@@ -7,7 +38,7 @@
                 <div class="logo-box pull-left">
                     <figure class="logo">
                         <a href="{{ route('home') }}">
-                            <img src="{{ asset('frontend/assets/images/logo/logo1.png') }}" alt="Innovation Trove" style="max-height: 52px; width: auto;">
+                            <img src="{{ asset('frontend/assets/images/logo/logo1.png') }}" alt="Innovation Trove™" style="max-height: 52px; width: auto;">
                         </a>
                     </figure>
                 </div>
@@ -27,11 +58,20 @@
                                 <li class="{{ Request::is('about') ? 'current' : '' }}">
                                     <a href="{{ route('about') }}">About Us</a>
                                 </li>
+                                <li class="dropdown {{ Request::is('products*') ? 'current' : '' }}">
+                                    <a href="{{ route('products.index') }}">Products</a>
+                                    <ul style="min-width: 290px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border-radius: 8px;">
+                                        <li><a href="{{ route('products.index') }}" style="font-weight: 600;"><i class="fas fa-th-large mr-2 text-primary" style="font-size: 13px;"></i> All Products Suite</a></li>
+                                        <li><a href="{{ route('products.school') }}"><i class="fas fa-graduation-cap mr-2" style="color: #4f46e5; font-size: 13px;"></i> ITrove School <span class="badge badge-pill badge-primary ml-1" style="font-size: 9px; vertical-align: middle;">ERP</span></a></li>
+                                        <li><a href="{{ route('products.pos') }}"><i class="fas fa-cash-register mr-2" style="color: #059669; font-size: 13px;"></i> ITrove POS <span class="badge badge-pill badge-success ml-1" style="font-size: 9px; vertical-align: middle;">POS</span></a></li>
+                                        <li><a href="{{ route('products.bill') }}"><i class="fas fa-file-invoice-dollar mr-2" style="color: #2563eb; font-size: 13px;"></i> ITrove Bill <span class="badge badge-pill badge-info ml-1" style="font-size: 9px; vertical-align: middle;">GST</span></a></li>
+                                    </ul>
+                                </li>
                                 <li class="{{ Request::is('services') || Request::is('service-details*') ? 'current' : '' }}">
                                     <a href="{{ route('services') }}">Services</a>
                                 </li>
                                 <li class="{{ Request::is('works') || Request::is('project-details*') ? 'current' : '' }}">
-                                    <a href="{{ route('works') }}">Works / Portfolio</a>
+                                    <a href="{{ route('works') }}">Works</a>
                                 </li>
                                 <li class="{{ Request::is('blog*') ? 'current' : '' }}">
                                     <a href="{{ route('blog') }}">Blog</a>
@@ -57,7 +97,7 @@
         <div class="auto-container">
             <div class="outer-box clearfix">
                 <figure class="sticky-logo pull-left">
-                    <a href="{{ route('home') }}"><img src="{{ asset('frontend/assets/images/logo/logo6.png') }}" alt="Innovation Trove" style="max-height: 48px; width: auto;"></a>
+                    <a href="{{ route('home') }}"><img src="{{ asset('frontend/assets/images/logo/logo6.png') }}" alt="Innovation Trove™" style="max-height: 48px; width: auto;"></a>
                 </figure>
                 <div class="menu-area pull-right clearfix">
                     <nav class="main-menu clearfix">
@@ -83,7 +123,7 @@
     <nav class="menu-box">
         <div class="nav-logo">
             <a href="{{ route('home') }}">
-                <img src="{{ asset('frontend/assets/images/logo/logo1.png') }}" alt="Innovation Trove" title="Logo" style="max-height: 52px; width: auto;">
+                <img src="{{ asset('frontend/assets/images/logo/logo1.png') }}" alt="Innovation Trove™" title="Logo" style="max-height: 52px; width: auto;">
             </a>
         </div>
         <div class="menu-outer">

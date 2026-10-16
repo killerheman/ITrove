@@ -13,6 +13,7 @@ use App\Http\Controllers\Admin\ServicesController;
 use App\Http\Controllers\Admin\WorkController;
 use App\Http\Controllers\Admin\PriceController;
 use App\Http\Controllers\Admin\LeadController;
+use App\Http\Controllers\Admin\InquiryController;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Route;
 
@@ -47,6 +48,12 @@ Route::get('/about',[FrontendController::class,'about'])->name('about');
 Route::post('news-letter',[FrontendController::class,'news_letter'])->name('newsletter');
 Route::get('blog',[FrontendController::class,'blog'])->name('blog');
 Route::get('blog-details/{slug}',[FrontendController::class,'blogDetails'])->name('blog-details');
+
+// Flagship Software & SaaS Products
+Route::get('/products', [FrontendController::class, 'products'])->name('products.index');
+Route::get('/products/itrove-school', [FrontendController::class, 'productSchool'])->name('products.school');
+Route::get('/products/itrove-pos', [FrontendController::class, 'productPos'])->name('products.pos');
+Route::get('/products/itrove-bill', [FrontendController::class, 'productBill'])->name('products.bill');
 
 //Policy URL
 Route::get('/privacy-policy',[FrontendController::class,'privacyPolicy'])->name('privacy-policy');
@@ -92,6 +99,11 @@ Route::group(['prefix'=>'admin','as'=>'admin.', 'middleware' => 'auth'],function
     Route::post('lead/{id}/status', [LeadController::class, 'updateStatus'])->name('lead.updateStatus');
     Route::post('lead/{id}/activity', [LeadController::class, 'addActivity'])->name('lead.addActivity');
     Route::get('lead-send-digest', [LeadController::class, 'sendDailyDigest'])->name('lead.sendDigest');
+
+    // Client Inquiries & Quote Requests
+    Route::get('inquiries', [InquiryController::class, 'index'])->name('inquiries.index');
+    Route::delete('inquiries/contact/{id}', [InquiryController::class, 'deleteContact'])->name('inquiries.deleteContact');
+    Route::delete('inquiries/quote/{id}', [InquiryController::class, 'deleteQuote'])->name('inquiries.deleteQuote');
 
 });
 

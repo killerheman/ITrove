@@ -23,8 +23,17 @@ class AdminQuoteMail extends Mailable
     public function envelope()
     {
         $name = is_object($this->data) ? ($this->data->name ?? 'Client') : ($this->data['name'] ?? 'Client');
+        $email = is_object($this->data) ? ($this->data->email ?? null) : ($this->data['email'] ?? null);
+        $service = is_object($this->data) ? ($this->data->service ?? 'Project') : ($this->data['service'] ?? 'Project');
+        
+        $replyTo = [];
+        if (!empty($email) && filter_var($email, FILTER_VALIDATE_EMAIL)) {
+            $replyTo[] = new \Illuminate\Mail\Mailables\Address($email, $name);
+        }
+
         return new Envelope(
-            subject: '[New Quote Lead] Project Quote Request from ' . $name . ' | Innovation Trove',
+            subject: '📋 [New Project Estimate Request] ' . $name . ' (' . $service . ') — Innovation Trove',
+            replyTo: $replyTo,
         );
     }
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tmAmberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB9506"/>
+      <stop offset="50%" stop-color="#FF7A00"/>
+      <stop offset="100%" stop-color="#D95000"/>
+    </linearGradient>
+    <linearGradient id="tmNavyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020835"/>
+      <stop offset="100%" stop-color="#000279"/>
+    </linearGradient>
+    <filter id="tmShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#FB9506" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Ring -->
+  <circle cx="100" cy="100" r="92" fill="url(#tmNavyGrad)" stroke="url(#tmAmberGrad)" stroke-width="4.5" filter="url(#tmShadow)"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#FB9506" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <circle cx="100" cy="100" r="76" fill="#030b42" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+  <!-- Shield Shape -->
+  <path d="M 100 45 L 132 58 C 132 88 118 106 100 114 C 82 106 68 88 68 58 Z" fill="rgba(251, 149, 6, 0.12)" stroke="url(#tmAmberGrad)" stroke-width="2"/>
+  
+  <!-- Stylized TM Monogram inside shield -->
+  <text x="100" y="87" font-family="'Jost', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="900" fill="#FB9506" text-anchor="middle" letter-spacing="1">TM</text>
+
+  <!-- Typography -->
+  <text x="100" y="132" font-family="'Jost', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="1.2">TRADEMARK APPLIED</text>
+  <text x="100" y="148" font-family="'Jost', 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FB9506" text-anchor="middle" letter-spacing="1.5">CLASS 42 • IT &amp; SOFTWARE</text>
+  <text x="100" y="162" font-family="'Jost', 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#cbd5e1" text-anchor="middle" letter-spacing="0.8">INTELLECTUAL PROPERTY</text>
+</svg>

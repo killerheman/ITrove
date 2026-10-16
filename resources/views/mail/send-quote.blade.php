@@ -26,11 +26,25 @@
                     
                     <!-- Header Banner -->
                     <tr>
-                        <td style="background: linear-gradient(135deg, #070b28 0%, #000279 60%, #1a1f5c 100%); padding: 32px 30px; text-align: center;">
+                        <td style="background: linear-gradient(135deg, #050826 0%, #000279 60%, #1e1b4b 100%); padding: 32px 30px; text-align: center;">
                             <a href="{{ url('/') }}" target="_blank" style="text-decoration: none; display: inline-block;">
-                                <img src="{{ asset('frontend/assets/images/logo.png') }}" alt="Innovation Trove" style="max-height: 48px; width: auto; display: block; margin: 0 auto;" />
+                                <table border="0" cellpadding="0" cellspacing="0" align="center" style="margin: 0 auto;">
+                                    <tr>
+                                        <td style="vertical-align: middle; padding-right: 14px;">
+                                            <img src="{{ asset('frontend/assets/images/logo/logo1.png') }}" alt="Innovation Trove Logo" style="height: 48px; width: auto; display: block; border: 0;" />
+                                        </td>
+                                        <td style="vertical-align: middle; text-align: left;">
+                                            <span style="font-size: 26px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px; display: block; line-height: 1.1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                                Innovation<span style="color: #fb9506;">Trove</span><span style="font-size: 15px; vertical-align: top; color: #fb9506;">™</span>
+                                            </span>
+                                            <span style="font-size: 11px; color: #cbd5e1; letter-spacing: 1.2px; text-transform: uppercase; display: block; margin-top: 4px; font-weight: 600;">
+                                                DPIIT Recognized Startup &bull; Govt. of India
+                                            </span>
+                                        </td>
+                                    </tr>
+                                </table>
                             </a>
-                            <div style="margin-top: 14px; font-size: 13px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #fb9506;">
+                            <div style="margin-top: 14px; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #fb9506;">
                                 Engineering Scalable Digital Innovations
                             </div>
                         </td>

@@ -11,14 +11,26 @@
             <td align="center">
                 <table border="0" cellpadding="0" cellspacing="0" width="600" style="max-width: 600px; background-color: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); border: 1px solid #e2e8f0;">
                     <tr>
-                        <td style="background-color: #000279; padding: 24px; text-align: left; color: #ffffff;">
-                            <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #ffffff;">
-                                &#128640; New Project Quote Request Received
-                            </h2>
-                            <div style="font-size: 13px; color: #fb9506; margin-top: 4px;">
-                                Innovation Trove Admin Notification
-                            </div>
+                        <td style="background: linear-gradient(135deg, #050826 0%, #000279 60%, #1e1b4b 100%); padding: 24px; text-align: left; color: #ffffff;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td style="vertical-align: middle;">
+                                        <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #ffffff;">
+                                            &#128640; New Project Quote Request Received
+                                        </h2>
+                                        <div style="font-size: 13px; color: #fb9506; margin-top: 4px; font-weight: 600;">
+                                            Innovation Trove™ &bull; DPIIT Recognized Startup
+                                        </div>
+                                    </td>
+                                    <td align="right" style="vertical-align: middle;">
+                                        <img src="{{ asset('frontend/assets/images/logo/logo1.png') }}" alt="Innovation Trove" style="height: 40px; width: auto; display: block; border: 0;" />
+                                    </td>
+                                </tr>
+                            </table>
                         </td>
+                    </tr>
+                    <tr>
+                        <td style="height: 4px; background: linear-gradient(90deg, #fb9506 0%, #ff5e3a 100%);"></td>
                     </tr>
                     <tr>
                         <td style="padding: 28px;">

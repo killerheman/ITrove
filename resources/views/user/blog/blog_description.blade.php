@@ -111,7 +111,7 @@
                             <p>Your email address will not be published. Required fields are marked *</p>
                         </div>
                         <div class="form-inner">
-                            <form method="post" action="https://azim.commonsupport.com/Bithlo/blog-details.html" class="comment-form"> 
+                            <form method="post" action="javascript:void(0);" class="comment-form"> 
                                 <div class="row clearfix">
                                     <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                         <input type="text" name="name" placeholder="Name" required="">
@@ -147,9 +147,9 @@
                             <h3>Search</h3>
                         </div>
                         <div class="search-inner">
-                            <form action="https://azim.commonsupport.com/Bithlo/blog-2.html" method="post" class="search-form">
+                            <form action="{{ route('blog') }}" method="get" class="search-form">
                                 <div class="form-group">
-                                    <input type="search" name="search-field" placeholder="Search......" required="">
+                                    <input type="search" name="search" placeholder="Search......" required="">
                                     <button type="submit"><i class="fas fa-search"></i></button>
                                 </div>
                             </form>

@@ -52,6 +52,7 @@
                                 <li><a href="{{ route('products.school') }}">ITrove School (ERP)</a></li>
                                 <li><a href="{{ route('products.pos') }}">ITrove POS (Retail/Dine)</a></li>
                                 <li><a href="{{ route('products.bill') }}">ITrove Bill (GST Invoicing)</a></li>
+                                <li><a href="{{ route('products.hms') }}">ITrove HMS (Hospital ERP)</a></li>
                                 <li><a href="{{ route('about') }}">About Innovation Trove</a></li>
                                 <li><a href="{{ route('works') }}">Portfolio & Case Studies</a></li>
                                 <li><a href="{{ route('privacy-policy') }}">Privacy Policy</a></li>

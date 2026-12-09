@@ -238,7 +238,7 @@
 
         <div class="row clearfix">
             <!-- Product 1: ITrove School -->
-            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
                 <div class="card h-100 shadow-sm" style="border-radius: 12px; overflow: hidden; background: #ffffff; border: 1px solid #e2e8f0; transition: transform 0.3s ease, box-shadow 0.3s ease;">
                     <div style="background: linear-gradient(135deg, #000140 0%, #000279 100%); padding: 12px 18px; display: flex; align-items: center; justify-content: space-between;">
                         <span class="badge badge-pill font-weight-bold" style="font-size: 10px; letter-spacing: 0.5px; background: rgba(255, 255, 255, 0.14); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.24);">LARAVEL &bull; 3 FLUTTER APPS</span>
@@ -276,7 +276,7 @@
             </div>
 
             <!-- Product 2: ITrove POS -->
-            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
                 <div class="card h-100 shadow-sm" style="border-radius: 12px; overflow: hidden; background: #ffffff; border: 1px solid #e2e8f0; transition: transform 0.3s ease, box-shadow 0.3s ease;">
                     <div style="background: linear-gradient(135deg, #000140 0%, #000279 100%); padding: 12px 18px; display: flex; align-items: center; justify-content: space-between;">
                         <span class="badge badge-pill font-weight-bold" style="font-size: 10px; letter-spacing: 0.5px; background: rgba(255, 255, 255, 0.14); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.24);">RETAIL &bull; RESTAURANT</span>
@@ -314,7 +314,7 @@
             </div>
 
             <!-- Product 3: ITrove Bill -->
-            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
                 <div class="card h-100 shadow-sm" style="border-radius: 12px; overflow: hidden; background: #ffffff; border: 1px solid #e2e8f0; transition: transform 0.3s ease, box-shadow 0.3s ease;">
                     <div style="background: linear-gradient(135deg, #000140 0%, #000279 100%); padding: 12px 18px; display: flex; align-items: center; justify-content: space-between;">
                         <span class="badge badge-pill font-weight-bold" style="font-size: 10px; letter-spacing: 0.5px; background: rgba(255, 255, 255, 0.14); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.24);">FINTECH &bull; GST BILLING</span>
@@ -344,6 +344,44 @@
                                 Explore Details <i class="fas fa-arrow-right ml-1"></i>
                             </a>
                             <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm font-weight-bold px-3 py-2" style="border-radius: 6px; border: 1.5px solid #000279; color: #000279; background: transparent;">
+                                Launch App <i class="fas fa-external-link-alt ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4: ITrove HMS -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="card h-100 shadow-sm" style="border-radius: 12px; overflow: hidden; background: #ffffff; border: 1px solid #e2e8f0; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div style="background: linear-gradient(135deg, #000140 0%, #000279 100%); padding: 12px 18px; display: flex; align-items: center; justify-content: space-between;">
+                        <span class="badge badge-pill font-weight-bold" style="font-size: 10px; letter-spacing: 0.5px; background: rgba(255, 255, 255, 0.14); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.24);">HEALTHCARE &bull; HOSPITAL HMS</span>
+                        <a href="https://itrovehms.com/" target="_blank" rel="noopener noreferrer" style="color: #e2e8f0; font-size: 12px; font-weight: 600;">itrovehms.com <i class="fas fa-external-link-alt ml-1"></i></a>
+                    </div>
+                    <a href="{{ route('products.hms') }}" style="display: block; overflow: hidden; background: #ffffff; border-bottom: 1px solid #e2e8f0;">
+                        <img src="{{ asset('frontend/assets/images/products/hms-dashboard-mockup.svg') }}" alt="ITrove HMS Hospital & Clinic Management" style="width: 100%; height: auto; display: block; transition: transform 0.4s ease;">
+                    </a>
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center mb-2">
+                                <h3 style="font-size: 20px; font-weight: 800; color: #0f172a; margin: 0;">ITrove HMS</h3>
+                                <span class="badge ml-2" style="font-size: 10px; background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16); font-weight: 700;">LIVE</span>
+                            </div>
+                            <p style="font-size: 13.5px; color: #64748b; line-height: 22px; margin-bottom: 15px;">
+                                Cloud hospital &amp; clinic management with Smart TV OPD tokens, multi-language e-prescriptions, pharmacy stock, lab &amp; GST billing.
+                            </p>
+                            <ul style="font-size: 13px; color: #334155; line-height: 22px; padding-left: 0; list-style: none; margin-bottom: 20px;">
+                                <li class="mb-1"><i class="fas fa-check-circle mr-2" style="color: #000279;"></i> OPD Queue &amp; Waiting-Room TV Tokens</li>
+                                <li class="mb-1"><i class="fas fa-check-circle mr-2" style="color: #000279;"></i> Multi-Language Doctor E-Prescriptions</li>
+                                <li class="mb-1"><i class="fas fa-check-circle mr-2" style="color: #000279;"></i> Pharmacy Batch, MRP &amp; Expiry Alerts</li>
+                                <li class="mb-1"><i class="fas fa-check-circle mr-2" style="color: #000279;"></i> Lab Integration &amp; Unified GST Billing</li>
+                            </ul>
+                        </div>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between flex-wrap">
+                            <a href="{{ route('products.hms') }}" class="btn btn-sm font-weight-bold px-3 py-2" style="background: #000279; border-color: #000279; color: #ffffff; border-radius: 6px;">
+                                Explore Details <i class="fas fa-arrow-right ml-1"></i>
+                            </a>
+                            <a href="https://itrovehms.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm font-weight-bold px-3 py-2" style="border-radius: 6px; border: 1.5px solid #000279; color: #000279; background: transparent;">
                                 Launch App <i class="fas fa-external-link-alt ml-1"></i>
                             </a>
                         </div>

@@ -603,6 +603,34 @@ class WorkSeeder extends Seeder
                     </div>',
             ],
             [
+                'title' => 'ITrove HMS - Cloud Hospital & Clinic Management System',
+                'slug' => 'itrove-hms-hospital-management-system',
+                'category' => 'SaaS & Enterprise ERP',
+                'live_url' => 'https://itrovehms.com/',
+                'featured_order' => 25,
+                'technology' => 'Laravel, MySQL, OPD TV Token Engine, Multi-Language E-Rx, Pharmacy & Lab Billing',
+                'image' => 'frontend/assets/images/products/hms-dashboard-mockup.svg',
+                'thumbnail' => 'frontend/assets/images/products/hms-dashboard-mockup.svg',
+                'screenshot_img' => 'frontend/assets/images/products/hms-dashboard-mockup.svg',
+                'meta_keyword' => 'ITrove HMS, hospital management software, clinic management system, OPD queue TV token, e-prescription software, pharmacy GST billing',
+                'meta_title' => 'ITrove HMS - Cloud Hospital & Clinic Management Software | Innovation Trove',
+                'meta_description' => 'Cloud hospital and clinic management system featuring real-time OPD queue and Smart TV tokens, multi-language doctor e-prescriptions, pharmacy batch/expiry tracking, lab integration, and unified GST billing.',
+                'short_description' => 'All-in-one cloud hospital and clinic management software featuring Smart TV OPD token queues, multi-language e-prescriptions, prescription-linked pharmacy stock control, diagnostic lab workflows, and unified GST billing.',
+                'full_description' => '
+                    <div class="project-case-study">
+                        <h3>Product Overview</h3>
+                        <p><strong>ITrove HMS</strong> (<a href="https://itrovehms.com/" target="_blank" rel="noopener noreferrer">itrovehms.com</a>) is a cloud-based hospital and clinic management platform engineered to unify patient queues, clinical consultations, diagnostics, pharmacy inventory, and GST billing in one browser-accessible system.</p>
+
+                        <h3>Key Capabilities Delivered</h3>
+                        <ul class="list-style-one clearfix mb-4">
+                            <li><strong>OPD Queue &amp; Smart TV Tokens:</strong> Real-time digital waiting-area token displays, multi-doctor queue tracking, and live WhatsApp queue links for patients.</li>
+                            <li><strong>Doctor Desk &amp; E-Prescriptions:</strong> Digital prescription writing supporting multiple languages, structured dosage frequency layouts, and instant patient history lookup.</li>
+                            <li><strong>Pharmacy &amp; Stock Control:</strong> Counter billing connected directly to doctor prescriptions with batch number, MRP, and automated expiry alert tracking.</li>
+                            <li><strong>Diagnostic Lab &amp; Unified GST Billing:</strong> Seamless pathology test management combined with unified consultation, lab, and pharmacy GST invoices across Cash, UPI, Cards, and Net Banking.</li>
+                        </ul>
+                    </div>',
+            ],
+            [
                 'title' => 'ITrove Enterprise ERP Platform',
                 'slug' => 'itrove-enterprise-resource-planning-erp',
                 'category' => 'SaaS & Enterprise ERP',

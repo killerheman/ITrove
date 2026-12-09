@@ -54,6 +54,7 @@ Route::get('/products', [FrontendController::class, 'products'])->name('products
 Route::get('/products/itrove-school', [FrontendController::class, 'productSchool'])->name('products.school');
 Route::get('/products/itrove-pos', [FrontendController::class, 'productPos'])->name('products.pos');
 Route::get('/products/itrove-bill', [FrontendController::class, 'productBill'])->name('products.bill');
+Route::get('/products/itrove-hms', [FrontendController::class, 'productHms'])->name('products.hms');
 
 //Policy URL
 Route::get('/privacy-policy',[FrontendController::class,'privacyPolicy'])->name('privacy-policy');

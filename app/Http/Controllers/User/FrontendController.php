@@ -227,6 +227,11 @@ class FrontendController extends Controller
     {
         return view('user.products.bill');
     }
+
+    public function productHms()
+    {
+        return view('user.products.hms');
+    }
     // News letter
     public function news_letter(Request $request){
         $validate=$request->validate([

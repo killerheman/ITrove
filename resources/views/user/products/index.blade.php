@@ -193,6 +193,59 @@
     </div>
 </section>
 
+<!-- Product 4: ITrove HMS -->
+<section class="product-showcase-section py-5" style="background: #ffffff; border-bottom: 1px solid #e2e8f0;">
+    <div class="auto-container">
+        <div class="row align-items-center clearfix flex-lg-row-reverse">
+            <div class="col-lg-6 col-md-12 col-sm-12 content-column mb-4 mb-lg-0">
+                <div class="product-card-content pl-lg-3">
+                    <div class="d-flex align-items-center mb-2 flex-wrap">
+                        <span class="badge px-3 py-1 font-weight-bold mr-2 mb-1" style="font-size: 11px; letter-spacing: 0.5px; background: #000279; color: #ffffff;">
+                            HOSPITAL &amp; CLINIC HMS
+                        </span>
+                        <span class="badge px-2 py-1 font-weight-bold mb-1" style="font-size: 11px; background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16);">
+                            OPD TV TOKENS &bull; PHARMACY &bull; LAB
+                        </span>
+                    </div>
+                    <h2 style="font-size: 34px; font-weight: 800; color: #0f172a; line-height: 1.25; margin-bottom: 15px;">
+                        ITrove HMS <span style="font-size: 20px; font-weight: 600; color: #64748b;">(Cloud Hospital &amp; Clinic ERP)</span>
+                    </h2>
+                    <p style="font-size: 15.5px; line-height: 26px; color: #475569; margin-bottom: 20px;">
+                        All-in-one cloud hospital and clinic management platform uniting waiting-room OPD Smart TV token displays, multi-language doctor e-prescriptions, diagnostic lab orders, batch/expiry-tracked pharmacy stock, and unified GST billing from any browser.
+                    </p>
+
+                    <!-- Feature Pills -->
+                    <div class="d-flex flex-wrap mb-4">
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Real-Time OPD Queue &amp; Smart TV Tokens</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Multi-Language Doctor E-Prescriptions</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Pharmacy Batch, MRP &amp; Expiry Control</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Diagnostic Lab &amp; Pathology Workflows</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Unified Consult, Lab &amp; Pharmacy GST Billing</span>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="d-flex align-items-center flex-wrap">
+                        <a href="{{ route('products.hms') }}" class="theme-btn btn-ten mr-3 mb-2" style="padding: 10px 24px; font-size: 14px;">
+                            Explore HMS Capabilities <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                        <a href="https://itrovehms.com/" target="_blank" rel="noopener noreferrer" class="btn mb-2 font-weight-bold" style="padding: 9px 20px; font-size: 14px; border-radius: 8px; border: 2px solid #000279; color: #000279; background: transparent;">
+                            Launch itrovehms.com <i class="fas fa-external-link-alt ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-12 col-sm-12 image-column">
+                <div class="product-preview-wrap shadow-lg rounded" style="border: 1px solid #cbd5e1; overflow: hidden; background: #ffffff; transition: transform 0.3s ease;">
+                    <a href="{{ route('products.hms') }}">
+                        <img src="{{ asset('frontend/assets/images/products/hms-dashboard-mockup.svg') }}" alt="ITrove HMS Hospital Management UI Preview" style="width: 100%; height: auto; display: block;">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- Enterprise Deployment Models -->
 <section class="deployment-models-section py-5" style="background: #ffffff;">
     <div class="auto-container">

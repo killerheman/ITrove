@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hmsHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000140"/>
+      <stop offset="100%" stop-color="#000279"/>
+    </linearGradient>
+    <filter id="hmsDrop" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000140" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- App Window Frame -->
+  <rect x="15" y="15" width="870" height="550" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" filter="url(#hmsDrop)"/>
+
+  <!-- Top Header Bar -->
+  <rect x="25" y="25" width="850" height="48" rx="12" fill="url(#hmsHeader)"/>
+  <g transform="translate(42, 39)">
+    <text x="0" y="15" font-family="'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="900" fill="#ffffff" letter-spacing="0.4">
+      ITrove HMS<tspan font-size="11" fill="#fb9506">™</tspan>
+    </text>
+    <text x="115" y="15" font-family="'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">
+      &#8226; Cloud Hospital &amp; Clinic Management
+    </text>
+
+    <rect x="520" y="-1" width="118" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.24)"/>
+    <text x="579" y="13.5" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">OPD LIVE QUEUE</text>
+
+    <rect x="648" y="-1" width="105" height="22" rx="11" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.24)"/>
+    <text x="700" y="13.5" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">TV TOKEN SYNC</text>
+
+    <rect x="762" y="-1" width="60" height="22" rx="11" fill="#fb9506"/>
+    <text x="792" y="13.5" font-family="sans-serif" font-size="9.5" font-weight="800" fill="#ffffff" text-anchor="middle">GST OK</text>
+  </g>
+
+  <!-- Left Sidebar -->
+  <rect x="25" y="84" width="175" height="470" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <g transform="translate(38, 102)">
+    <rect x="0" y="0" width="149" height="34" rx="8" fill="#000279"/>
+    <text x="16" y="21" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">OPD Queue &amp; Tokens</text>
+
+    <rect x="0" y="44" width="149" height="32" rx="8" fill="#eef0ff"/>
+    <text x="16" y="64" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#000279">Doctor E-Rx Desk</text>
+
+    <text x="16" y="104" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#475569">Pharmacy &amp; Stock</text>
+    <text x="16" y="140" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#475569">Diagnostic Lab</text>
+    <text x="16" y="176" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#475569">GST Billing &amp; Invoices</text>
+    <text x="16" y="212" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#475569">Patient Records</text>
+    <text x="16" y="248" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#475569">WhatsApp Queue Link</text>
+
+    <!-- Bottom Status Box -->
+    <rect x="0" y="340" width="149" height="96" rx="10" fill="#eef0ff" stroke="#cbd5e1"/>
+    <text x="14" y="362" font-family="sans-serif" font-size="10" font-weight="800" fill="#000279">WAITING ROOM TV</text>
+    <text x="14" y="385" font-family="sans-serif" font-size="22" font-weight="900" fill="#000279">Token #14</text>
+    <text x="14" y="405" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#475569">Dr. A. Verma &#8226; Cabin 2</text>
+    <text x="14" y="422" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#000279">Live on Smart TV</text>
+  </g>
+
+  <!-- Main Content Area -->
+  <!-- KPI Row -->
+  <g transform="translate(214, 84)">
+    <rect x="0" y="0" width="155" height="82" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="14" y="24" font-family="sans-serif" font-size="10" font-weight="700" fill="#64748b">TODAY OPD TOKENS</text>
+    <text x="14" y="54" font-family="sans-serif" font-size="24" font-weight="900" fill="#000279">68</text>
+    <text x="14" y="70" font-family="sans-serif" font-size="10" font-weight="600" fill="#475569">14 waiting &#8226; 54 seen</text>
+
+    <rect x="168" y="0" width="155" height="82" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="182" y="24" font-family="sans-serif" font-size="10" font-weight="700" fill="#64748b">PHARMACY BILLS</text>
+    <text x="182" y="54" font-family="sans-serif" font-size="24" font-weight="900" fill="#000279">₹42,850</text>
+    <text x="182" y="70" font-family="sans-serif" font-size="10" font-weight="600" fill="#475569">Rx Auto-Linked</text>
+
+    <rect x="336" y="0" width="155" height="82" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="350" y="24" font-family="sans-serif" font-size="10" font-weight="700" fill="#64748b">LAB TESTS</text>
+    <text x="350" y="54" font-family="sans-serif" font-size="24" font-weight="900" fill="#000279">31</text>
+    <text x="350" y="70" font-family="sans-serif" font-size="10" font-weight="600" fill="#475569">Pathology &amp; Reports</text>
+
+    <rect x="504" y="0" width="156" height="82" rx="10" fill="#000279"/>
+    <text x="518" y="24" font-family="sans-serif" font-size="10" font-weight="700" fill="#cbd5e1">EXPIRY ALERTS</text>
+    <text x="518" y="54" font-family="sans-serif" font-size="24" font-weight="900" fill="#ffffff">Batch OK</text>
+    <text x="518" y="70" font-family="sans-serif" font-size="10" font-weight="600" fill="#fb9506">MRP &amp; Batch Tracked</text>
+  </g>
+
+  <!-- Doctor E-Prescription & Billing Panel -->
+  <rect x="214" y="180" width="405" height="374" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <g transform="translate(232, 200)">
+    <text x="0" y="14" font-family="sans-serif" font-size="13.5" font-weight="800" fill="#0f172a">Doctor Desk &amp; Multi-Language E-Prescription</text>
+    <rect x="275" y="-2" width="94" height="22" rx="6" fill="#eef0ff"/>
+    <text x="322" y="12.5" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#000279" text-anchor="middle">TOKEN #14</text>
+
+    <rect x="0" y="30" width="369" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="14" y="49" font-family="sans-serif" font-size="11" font-weight="700" fill="#0f172a">Patient: Rajesh Kumar (38Y / M)</text>
+    <text x="14" y="64" font-family="sans-serif" font-size="10" fill="#64748b">BP: 120/80 &#8226; Temp: 98.4°F &#8226; WhatsApp Queue Link Active</text>
+
+    <!-- Rx Table Header -->
+    <rect x="0" y="88" width="369" height="28" rx="6" fill="#000279"/>
+    <text x="12" y="106" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">MEDICINE / LAB TEST</text>
+    <text x="200" y="106" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">DOSAGE</text>
+    <text x="305" y="106" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">DAYS</text>
+
+    <!-- Rx Row 1 -->
+    <line x1="0" y1="150" x2="369" y2="150" stroke="#f1f5f9"/>
+    <text x="12" y="136" font-family="sans-serif" font-size="11" font-weight="700" fill="#0f172a">Tab. Azithromycin 500mg</text>
+    <text x="200" y="136" font-family="sans-serif" font-size="10.5" fill="#475569">1 - 0 - 0 (After Meal)</text>
+    <text x="308" y="136" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#000279">5 Days</text>
+
+    <!-- Rx Row 2 -->
+    <line x1="0" y1="184" x2="369" y2="184" stroke="#f1f5f9"/>
+    <text x="12" y="170" font-family="sans-serif" font-size="11" font-weight="700" fill="#0f172a">Tab. Paracetamol 650mg</text>
+    <text x="200" y="170" font-family="sans-serif" font-size="10.5" fill="#475569">1 - 0 - 1 (SOS)</text>
+    <text x="308" y="170" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#000279">3 Days</text>
+
+    <!-- Rx Row 3 -->
+    <line x1="0" y1="218" x2="369" y2="218" stroke="#f1f5f9"/>
+    <text x="12" y="204" font-family="sans-serif" font-size="11" font-weight="700" fill="#0f172a">Lab: CBC + Lipid Profile</text>
+    <text x="200" y="204" font-family="sans-serif" font-size="10.5" fill="#475569">Diagnostic Lab</text>
+    <text x="308" y="204" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#000279">Today</text>
+
+    <!-- Action Buttons -->
+    <rect x="0" y="286" width="176" height="36" rx="8" fill="#000279"/>
+    <text x="88" y="308" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">Print E-Rx &amp; Send Pharmacy</text>
+
+    <rect x="190" y="286" width="179" height="36" rx="8" fill="#eef0ff" stroke="#000279" stroke-width="1.2"/>
+    <text x="279" y="308" font-family="sans-serif" font-size="11" font-weight="700" fill="#000279" text-anchor="middle">Send WhatsApp Summary</text>
+  </g>
+
+  <!-- Right Panel: Unified GST Invoice & Pharmacy Dispense -->
+  <rect x="633" y="180" width="242" height="374" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <g transform="translate(649, 200)">
+    <text x="0" y="14" font-family="sans-serif" font-size="13" font-weight="800" fill="#0f172a">Unified GST Bill</text>
+    <text x="0" y="30" font-family="sans-serif" font-size="10" fill="#64748b">Consult + Lab + Pharmacy</text>
+
+    <rect x="0" y="44" width="210" height="165" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="12" y="66" font-family="sans-serif" font-size="10.5" fill="#475569">OPD Consultation</text>
+    <text x="196" y="66" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="end">₹500.00</text>
+
+    <text x="12" y="92" font-family="sans-serif" font-size="10.5" fill="#475569">Diagnostic Lab Panel</text>
+    <text x="196" y="92" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="end">₹850.00</text>
+
+    <text x="12" y="118" font-family="sans-serif" font-size="10.5" fill="#475569">Pharmacy (Batch #B42)</text>
+    <text x="196" y="118" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="end">₹340.00</text>
+
+    <text x="12" y="144" font-family="sans-serif" font-size="10.5" fill="#475569">CGST + SGST</text>
+    <text x="196" y="144" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="end">₹61.20</text>
+
+    <line x1="12" y1="160" x2="196" y2="160" stroke="#cbd5e1"/>
+    <text x="12" y="185" font-family="sans-serif" font-size="12" font-weight="800" fill="#000279">TOTAL</text>
+    <text x="196" y="185" font-family="sans-serif" font-size="14" font-weight="900" fill="#000279" text-anchor="end">₹1,751.20</text>
+
+    <!-- Payment Modes -->
+    <rect x="0" y="224" width="100" height="28" rx="6" fill="#eef0ff"/>
+    <text x="50" y="242" font-family="sans-serif" font-size="10" font-weight="700" fill="#000279" text-anchor="middle">UPI / QR</text>
+    <rect x="110" y="224" width="100" height="28" rx="6" fill="#eef0ff"/>
+    <text x="160" y="242" font-family="sans-serif" font-size="10" font-weight="700" fill="#000279" text-anchor="middle">CARD / CASH</text>
+
+    <rect x="0" y="286" width="210" height="36" rx="8" fill="#fb9506"/>
+    <text x="105" y="308" font-family="sans-serif" font-size="11.5" font-weight="800" fill="#ffffff" text-anchor="middle">Collect &amp; Print GST Receipt</text>
+  </g>
+</svg>

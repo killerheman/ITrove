@@ -10,7 +10,7 @@
                         </div>
                         <div class="widget-content">
                             <p style="color: #cfd8dc; line-height: 24px; margin-bottom: 20px;">
-                                <strong>Innovation Trove™</strong> is an agile, Government of India (DPIIT) recognized software engineering company designing bespoke web applications, SaaS platforms, mobile solutions, and enterprise ERPs for forward-thinking businesses across the <strong>USA, UK, Europe, and India</strong>.
+                                <strong>Innovation Trove™</strong> is an agile software engineering company designing bespoke web applications, SaaS platforms, mobile solutions, and enterprise ERPs for forward-thinking businesses across the <strong>USA, UK, Europe, and India</strong>.
                             </p>
                             <ul class="info-list clearfix">
                                 <li>
@@ -87,6 +87,9 @@
 
                             <form action="{{ route('newsletter') }}" method="post" class="subscribe-form">
                                 @csrf
+                                <div style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;" aria-hidden="true">
+                                    <input type="text" name="website" value="" tabindex="-1" autocomplete="off">
+                                </div>
                                 <div class="form-group">
                                     <input type="email" name="email" placeholder="Enter Business Email" required>
                                     <button type="submit" class="theme-btn btn-ten">Subscribe</button>
@@ -94,41 +97,6 @@
                             </form>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Corporate Trust & Accreditations Badges Strip -->
-        <div class="footer-trust-strip py-3 my-4" style="background: rgba(255, 255, 255, 0.04); border-top: 1px solid rgba(255, 255, 255, 0.08); border-bottom: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px;">
-            <div class="row align-items-center">
-                <div class="col-lg-3 col-md-6 col-6 my-2 text-center text-lg-left d-flex align-items-center justify-content-center justify-content-lg-start pl-lg-4">
-                    <img src="{{ asset('frontend/assets/images/trust/dpiit-startup-seal.svg') }}" alt="DPIIT Recognized Startup" style="width: 38px; height: 38px;" class="mr-2">
-                    <div style="line-height: 1.25; text-align: left;">
-                        <span class="d-block text-white font-weight-bold" style="font-size: 12px; letter-spacing: 0.3px;">DPIIT RECOGNIZED</span>
-                        <small style="color: #94a3b8; font-size: 11px;">Govt. of India Startup</small>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-6 col-6 my-2 text-center text-lg-left d-flex align-items-center justify-content-center justify-content-lg-start">
-                    <img src="{{ asset('frontend/assets/images/trust/trademark-seal.svg') }}" alt="Innovation Trove Trademark" style="width: 38px; height: 38px;" class="mr-2">
-                    <div style="line-height: 1.25; text-align: left;">
-                        <span class="d-block text-white font-weight-bold" style="font-size: 12px; letter-spacing: 0.3px;">INNOVATION TROVE™</span>
-                        <small style="color: #94a3b8; font-size: 11px;">Trademark Applied (Cl. 42)</small>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-6 col-6 my-2 text-center text-lg-left d-flex align-items-center justify-content-center justify-content-lg-start">
-                    <img src="{{ asset('frontend/assets/images/trust/ip-guarantee-seal.svg') }}" alt="100% IP Security" style="width: 38px; height: 38px;" class="mr-2">
-                    <div style="line-height: 1.25; text-align: left;">
-                        <span class="d-block text-white font-weight-bold" style="font-size: 12px; letter-spacing: 0.3px;">100% IP &amp; NDA SECURE</span>
-                        <small style="color: #94a3b8; font-size: 11px;">Zero Vendor Lock-in</small>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-6 col-6 my-2 text-center text-lg-right pr-lg-4">
-                    <button type="button" class="btn btn-outline-warning btn-sm" data-toggle="modal" data-target="#corporateCredentialsModal" style="border-radius: 8px; font-size: 12px; padding: 6px 16px; font-weight: 700;">
-                        <i class="fas fa-certificate mr-1"></i> View Accreditations
-                    </button>
                 </div>
             </div>
         </div>
@@ -141,7 +109,7 @@
                     </a>
                 </figure>
                 <div class="copyright">
-                    <p>Copyright &copy; {{ date('Y') }} <a href="{{ route('home') }}">Innovation Trove™ LLP</a>. All Rights Reserved. A DPIIT Recognized Startup (Govt. of India). Enterprise Software &amp; Web Development.</p>
+                    <p>Copyright &copy; {{ date('Y') }} <a href="{{ route('home') }}">Innovation Trove™ LLP</a>. All Rights Reserved. Enterprise Software &amp; Web Development.</p>
                 </div>
                 <ul class="social-links clearfix">
                     <li><a href="https://www.facebook.com/profile.php?id=100089113158762" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
@@ -153,6 +121,3 @@
         </div>
     </div>
 </footer>
-
-<!-- Corporate Credentials Modal Include -->
-@include('user.includes.credentials-modal')

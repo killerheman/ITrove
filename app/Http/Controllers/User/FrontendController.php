@@ -19,6 +19,7 @@ use App\Mail\NewsLetterMail;
 use App\Mail\AdminContactMail;
 use App\Mail\SendQuoteMail;
 use App\Mail\AdminQuoteMail;
+use App\Rules\Recaptcha;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Log;
 use SimpleSoftwareIO\QrCode\Facades\QrCode;
@@ -46,6 +47,11 @@ class FrontendController extends Controller
             'email' => 'required|email|max:255',
             'subject' => 'required',
             'message' => 'required',
+            'website' => 'nullable|max:0',
+            'g-recaptcha-response' => ['required', new Recaptcha()],
+        ], [
+            'g-recaptcha-response.required' => 'Please verify that you are not a robot.',
+            'website.max' => 'Invalid form submission detected.',
         ]);
          $data= contact::create([
            'name'=>$request->name,
@@ -107,7 +113,13 @@ class FrontendController extends Controller
             'name' => 'required|string|max:255',
             'phone' => 'required|min:10',
             'email' => 'required|email|max:255',
-            'description' => 'required'
+            'service' => 'nullable|string|max:255',
+            'description' => 'required',
+            'website' => 'nullable|max:0',
+            'g-recaptcha-response' => ['required', new Recaptcha()],
+        ], [
+            'g-recaptcha-response.required' => 'Please verify that you are not a robot.',
+            'website.max' => 'Invalid form submission detected.',
         ]);
 
          $data= Enquiry::create([
@@ -219,6 +231,9 @@ class FrontendController extends Controller
     public function news_letter(Request $request){
         $validate=$request->validate([
             'email' => 'required|email|max:255',
+            'website' => 'nullable|max:0',
+        ], [
+            'website.max' => 'Invalid form submission detected.',
         ]);
 
         $exists = NewsLetter::where('email', $request->email)->first();

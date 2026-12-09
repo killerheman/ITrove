@@ -56,21 +56,6 @@
                                 </p>
                             </div>
                         </div>
-
-                        <!-- Corporate Accreditations & Legitimacy Card -->
-                        <div class="contact-info-item d-flex align-items-start mb-4 p-3 bg-white rounded shadow-sm" style="border: 1px solid #edf2f7; border-left: 4px solid #fb9506; transition: all 0.3s ease;">
-                            <div class="contact-icon-wrapper mr-3 d-flex align-items-center justify-content-center" style="width: 52px; height: 52px; min-width: 52px; background: linear-gradient(135deg, #000279 0%, #fb9506 100%); border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 2, 121, 0.25);">
-                                <i class="fas fa-shield-alt text-white" style="font-size: 20px;"></i>
-                            </div>
-                            <div class="contact-item-text text-left">
-                                <h3 style="font-size: 17px; font-weight: 700; color: #000279; margin: 0 0 2px 0;">Corporate Accreditations &amp; IP</h3>
-                                <span style="display: block; font-size: 11px; font-weight: 700; color: #fb9506; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 6px;">DPIIT RECOGNIZED &bull; TRADEMARK APPLIED</span>
-                                <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4a5568;">
-                                    <strong>Entity:</strong> Innovation Trove™ LLP (Govt. of India Certified Startup)<br/>
-                                    <strong>Trademark:</strong> Innovation Trove™ (Class 42) &bull; <a href="javascript:void(0)" data-toggle="modal" data-target="#corporateCredentialsModal" style="color: #000279; font-weight: 700; text-decoration: underline;">Verify Credentials &rarr;</a>
-                                </p>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>

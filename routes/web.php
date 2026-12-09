@@ -35,17 +35,17 @@ Route::get('/training-register', [FrontendController::class, 'registerTrainingSt
 Route::resource('/student-register', StudentController::class);
 Route::get('/training-certificate', [FrontendController::class, 'trainingCertificate'])->name('trainingCertificate');
 Route::get('/contact-us',[FrontendController::class,'contact'])->name('contact');
-Route::post('/contact-us',[FrontendController::class,'enquiry'])->name('enquiry');
+Route::post('/contact-us', [FrontendController::class, 'enquiry'])->middleware('throttle:public-forms')->name('enquiry');
 
 Route::get('/get-quote',[FrontendController::class,'getQuote'])->name('get-quote');
-Route::post('/get-quote',[FrontendController::class,'quote'])->name('quote');
+Route::post('/get-quote', [FrontendController::class, 'quote'])->middleware('throttle:public-forms')->name('quote');
 
 Route::get('/services',[FrontendController::class,'services'])->name('services');
 Route::get('service-details/{slug}',[FrontendController::class,'serviceDetails'])->name('service_details');
 Route::get('/works',[FrontendController::class,'works'])->name('works');
 Route::get('/project-details/{slug}',[FrontendController::class,'projectDetails'])->name('project-details');
 Route::get('/about',[FrontendController::class,'about'])->name('about');
-Route::post('news-letter',[FrontendController::class,'news_letter'])->name('newsletter');
+Route::post('news-letter', [FrontendController::class, 'news_letter'])->middleware('throttle:public-forms')->name('newsletter');
 Route::get('blog',[FrontendController::class,'blog'])->name('blog');
 Route::get('blog-details/{slug}',[FrontendController::class,'blogDetails'])->name('blog-details');
 

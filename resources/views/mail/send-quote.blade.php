@@ -38,7 +38,7 @@
                                                 Innovation<span style="color: #fb9506;">Trove</span><span style="font-size: 15px; vertical-align: top; color: #fb9506;">™</span>
                                             </span>
                                             <span style="font-size: 11px; color: #cbd5e1; letter-spacing: 1.2px; text-transform: uppercase; display: block; margin-top: 4px; font-weight: 600;">
-                                                DPIIT Recognized Startup &bull; Govt. of India
+                                                Custom Software &amp; Web Solutions
                                             </span>
                                         </td>
                                     </tr>

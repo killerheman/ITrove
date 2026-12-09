@@ -61,10 +61,10 @@
                                 <li class="dropdown {{ Request::is('products*') ? 'current' : '' }}">
                                     <a href="{{ route('products.index') }}">Products</a>
                                     <ul style="min-width: 290px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border-radius: 8px;">
-                                        <li><a href="{{ route('products.index') }}" style="font-weight: 600;"><i class="fas fa-th-large mr-2 text-primary" style="font-size: 13px;"></i> All Products Suite</a></li>
-                                        <li><a href="{{ route('products.school') }}"><i class="fas fa-graduation-cap mr-2" style="color: #4f46e5; font-size: 13px;"></i> ITrove School <span class="badge badge-pill badge-primary ml-1" style="font-size: 9px; vertical-align: middle;">ERP</span></a></li>
-                                        <li><a href="{{ route('products.pos') }}"><i class="fas fa-cash-register mr-2" style="color: #059669; font-size: 13px;"></i> ITrove POS <span class="badge badge-pill badge-success ml-1" style="font-size: 9px; vertical-align: middle;">POS</span></a></li>
-                                        <li><a href="{{ route('products.bill') }}"><i class="fas fa-file-invoice-dollar mr-2" style="color: #2563eb; font-size: 13px;"></i> ITrove Bill <span class="badge badge-pill badge-info ml-1" style="font-size: 9px; vertical-align: middle;">GST</span></a></li>
+                                        <li><a href="{{ route('products.index') }}" style="font-weight: 600;"><i class="fas fa-th-large mr-2" style="color: #000279; font-size: 13px;"></i> All Products Suite</a></li>
+                                        <li><a href="{{ route('products.school') }}"><i class="fas fa-graduation-cap mr-2" style="color: #000279; font-size: 13px;"></i> ITrove School <span class="badge badge-pill ml-1" style="font-size: 9px; vertical-align: middle; background: #eef0ff; color: #000279;">ERP</span></a></li>
+                                        <li><a href="{{ route('products.pos') }}"><i class="fas fa-cash-register mr-2" style="color: #000279; font-size: 13px;"></i> ITrove POS <span class="badge badge-pill ml-1" style="font-size: 9px; vertical-align: middle; background: #eef0ff; color: #000279;">POS</span></a></li>
+                                        <li><a href="{{ route('products.bill') }}"><i class="fas fa-file-invoice-dollar mr-2" style="color: #000279; font-size: 13px;"></i> ITrove Bill <span class="badge badge-pill ml-1" style="font-size: 9px; vertical-align: middle; background: #eef0ff; color: #000279;">GST</span></a></li>
                                     </ul>
                                 </li>
                                 <li class="{{ Request::is('services') || Request::is('service-details*') ? 'current' : '' }}">

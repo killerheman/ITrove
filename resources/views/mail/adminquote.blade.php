@@ -19,7 +19,7 @@
                                             &#128640; New Project Quote Request Received
                                         </h2>
                                         <div style="font-size: 13px; color: #fb9506; margin-top: 4px; font-weight: 600;">
-                                            Innovation Trove™ &bull; DPIIT Recognized Startup
+                                            Innovation Trove™ &bull; Custom Software &amp; Web Solutions
                                         </div>
                                     </td>
                                     <td align="right" style="vertical-align: middle;">

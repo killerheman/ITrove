@@ -40,10 +40,10 @@
             <div class="col-lg-6 col-md-12 col-sm-12 content-column mb-4 mb-lg-0">
                 <div class="product-card-content pr-lg-3">
                     <div class="d-flex align-items-center mb-2 flex-wrap">
-                        <span class="badge badge-primary px-3 py-1 font-weight-bold mr-2 mb-1" style="font-size: 11px; letter-spacing: 0.5px; background: #4f46e5;">
+                        <span class="badge px-3 py-1 font-weight-bold mr-2 mb-1" style="font-size: 11px; letter-spacing: 0.5px; background: #000279; color: #ffffff;">
                             LARAVEL ADMIN &bull; 3 FLUTTER NATIVE APPS
                         </span>
-                        <span class="badge badge-success px-2 py-1 font-weight-bold mb-1" style="font-size: 11px; background: #10b981;">
+                        <span class="badge px-2 py-1 font-weight-bold mb-1" style="font-size: 11px; background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16);">
                             LIVE &bull; PRODUCTION READY
                         </span>
                     </div>
@@ -56,12 +56,12 @@
 
                     <!-- Feature Pills -->
                     <div class="d-flex flex-wrap mb-4">
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> 3 Flutter Mobile Apps (Student, Parent, Teacher)</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Timed Online Exams with Auto-Grading</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Multi-Child Profile Toggle for Parents</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Online Fees (Razorpay, Stripe, Paystack)</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Firebase Real-Time Push Notifications</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Bulk Student ID Cards &amp; TC Certificates</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> 3 Flutter Mobile Apps (Student, Parent, Teacher)</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Timed Online Exams with Auto-Grading</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Multi-Child Profile Toggle for Parents</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Online Fees (Razorpay, Stripe, Paystack)</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Firebase Real-Time Push Notifications</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Bulk Student ID Cards &amp; TC Certificates</span>
                     </div>
 
                     <!-- CTA Buttons -->
@@ -69,7 +69,7 @@
                         <a href="{{ route('products.school') }}" class="theme-btn btn-ten mr-3 mb-2" style="padding: 10px 24px; font-size: 14px;">
                             Explore Full eSchool Ecosystem <i class="fas fa-arrow-right ml-1"></i>
                         </a>
-                        <a href="https://itroveschool.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary mb-2 font-weight-bold" style="padding: 9px 20px; font-size: 14px; border-radius: 8px; border: 2px solid #4f46e5; color: #4f46e5;">
+                        <a href="https://itroveschool.com/" target="_blank" rel="noopener noreferrer" class="btn mb-2 font-weight-bold" style="padding: 9px 20px; font-size: 14px; border-radius: 8px; border: 2px solid #000279; color: #000279; background: transparent;">
                             Launch itroveschool.com <i class="fas fa-external-link-alt ml-1"></i>
                         </a>
                     </div>
@@ -94,10 +94,10 @@
             <div class="col-lg-6 col-md-12 col-sm-12 content-column mb-4 mb-lg-0">
                 <div class="product-card-content pl-lg-3">
                     <div class="d-flex align-items-center mb-2 flex-wrap">
-                        <span class="badge badge-success px-3 py-1 font-weight-bold mr-2 mb-1" style="font-size: 11px; letter-spacing: 0.5px; background: #059669;">
+                        <span class="badge px-3 py-1 font-weight-bold mr-2 mb-1" style="font-size: 11px; letter-spacing: 0.5px; background: #000279; color: #ffffff;">
                             RETAIL &amp; RESTAURANT POS
                         </span>
-                        <span class="badge badge-warning text-dark px-2 py-1 font-weight-bold mb-1" style="font-size: 11px; background: #fb9506; color: #fff !important;">
+                        <span class="badge px-2 py-1 font-weight-bold mb-1" style="font-size: 11px; background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16);">
                             TRENDING PRODUCT
                         </span>
                     </div>
@@ -110,19 +110,19 @@
 
                     <!-- Feature Pills -->
                     <div class="d-flex flex-wrap mb-4">
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Lightning Touch Billing (&lt;5 Seconds)</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Works 100% Offline with Auto Sync</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Thermal Printer &amp; Barcode Scanner Ready</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Multi-Outlet Warehouse Inventory</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Restaurant KOT &amp; Table Orders</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Lightning Touch Billing (&lt;5 Seconds)</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Works 100% Offline with Auto Sync</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Thermal Printer &amp; Barcode Scanner Ready</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Multi-Outlet Warehouse Inventory</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Restaurant KOT &amp; Table Orders</span>
                     </div>
 
                     <!-- CTA Buttons -->
                     <div class="d-flex align-items-center flex-wrap">
-                        <a href="{{ route('products.pos') }}" class="theme-btn btn-ten mr-3 mb-2" style="padding: 10px 24px; font-size: 14px; background: #059669;">
+                        <a href="{{ route('products.pos') }}" class="theme-btn btn-ten mr-3 mb-2" style="padding: 10px 24px; font-size: 14px;">
                             Explore POS Capabilities <i class="fas fa-arrow-right ml-1"></i>
                         </a>
-                        <a href="https://itrovepos.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-success mb-2 font-weight-bold" style="padding: 9px 20px; font-size: 14px; border-radius: 8px; border: 2px solid #059669; color: #059669;">
+                        <a href="https://itrovepos.com/" target="_blank" rel="noopener noreferrer" class="btn mb-2 font-weight-bold" style="padding: 9px 20px; font-size: 14px; border-radius: 8px; border: 2px solid #000279; color: #000279; background: transparent;">
                             Launch itrovepos.com <i class="fas fa-external-link-alt ml-1"></i>
                         </a>
                     </div>
@@ -147,10 +147,10 @@
             <div class="col-lg-6 col-md-12 col-sm-12 content-column mb-4 mb-lg-0">
                 <div class="product-card-content pr-lg-3">
                     <div class="d-flex align-items-center mb-2 flex-wrap">
-                        <span class="badge badge-info px-3 py-1 font-weight-bold mr-2 mb-1" style="font-size: 11px; letter-spacing: 0.5px; background: #2563eb; color: #ffffff;">
+                        <span class="badge px-3 py-1 font-weight-bold mr-2 mb-1" style="font-size: 11px; letter-spacing: 0.5px; background: #000279; color: #ffffff;">
                             GST INVOICING &amp; ACCOUNTING
                         </span>
-                        <span class="badge badge-primary px-2 py-1 font-weight-bold mb-1" style="font-size: 11px; background: #3b82f6;">
+                        <span class="badge px-2 py-1 font-weight-bold mb-1" style="font-size: 11px; background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16);">
                             E-INVOICE &amp; E-WAY BILL READY
                         </span>
                     </div>
@@ -163,19 +163,19 @@
 
                     <!-- Feature Pills -->
                     <div class="d-flex flex-wrap mb-4">
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> 15-Second GST Invoicing &amp; Quotations</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Automated WhatsApp Payment Reminders</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Direct Government E-Way Bill &amp; IRN</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> Multi-Currency Billing (USD, GBP, EUR, INR)</span>
-                        <span class="tech-pill"><i class="fas fa-check-circle text-success mr-1"></i> P&amp;L, Daybook &amp; Balance Sheet Reports</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> 15-Second GST Invoicing &amp; Quotations</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Automated WhatsApp Payment Reminders</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Direct Government E-Way Bill &amp; IRN</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> Multi-Currency Billing (USD, GBP, EUR, INR)</span>
+                        <span class="tech-pill"><i class="fas fa-check-circle mr-1" style="color: #000279;"></i> P&amp;L, Daybook &amp; Balance Sheet Reports</span>
                     </div>
 
                     <!-- CTA Buttons -->
                     <div class="d-flex align-items-center flex-wrap">
-                        <a href="{{ route('products.bill') }}" class="theme-btn btn-ten mr-3 mb-2" style="padding: 10px 24px; font-size: 14px; background: #2563eb;">
+                        <a href="{{ route('products.bill') }}" class="theme-btn btn-ten mr-3 mb-2" style="padding: 10px 24px; font-size: 14px;">
                             Explore Billing Features <i class="fas fa-arrow-right ml-1"></i>
                         </a>
-                        <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary mb-2 font-weight-bold" style="padding: 9px 20px; font-size: 14px; border-radius: 8px; border: 2px solid #2563eb; color: #2563eb;">
+                        <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" class="btn mb-2 font-weight-bold" style="padding: 9px 20px; font-size: 14px; border-radius: 8px; border: 2px solid #000279; color: #000279; background: transparent;">
                             Launch itrovebill.com <i class="fas fa-external-link-alt ml-1"></i>
                         </a>
                     </div>
@@ -207,8 +207,8 @@
 
         <div class="row clearfix text-center">
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="p-4 rounded shadow-sm h-100 bg-white" style="border: 1px solid #e2e8f0; border-top: 4px solid #4f46e5;">
-                    <div class="icon mb-3" style="font-size: 34px; color: #4f46e5;"><i class="fas fa-cloud"></i></div>
+                <div class="p-4 rounded shadow-sm h-100 bg-white" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279;">
+                    <div class="icon mb-3" style="font-size: 34px; color: #000279;"><i class="fas fa-cloud"></i></div>
                     <h3 style="font-size: 19px; font-weight: 700; color: #0f172a; margin-bottom: 10px;">Managed Cloud SaaS</h3>
                     <p style="font-size: 14px; color: #64748b; line-height: 22px;">
                         Zero server headaches. Automatic daily backups, 99.9% uptime SLA, security patches, and instant access via any browser and mobile apps.
@@ -217,8 +217,8 @@
             </div>
 
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="p-4 rounded shadow-sm h-100 bg-white" style="border: 1px solid #e2e8f0; border-top: 4px solid #059669;">
-                    <div class="icon mb-3" style="font-size: 34px; color: #059669;"><i class="fas fa-server"></i></div>
+                <div class="p-4 rounded shadow-sm h-100 bg-white" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279;">
+                    <div class="icon mb-3" style="font-size: 34px; color: #000279;"><i class="fas fa-server"></i></div>
                     <h3 style="font-size: 19px; font-weight: 700; color: #0f172a; margin-bottom: 10px;">Private Cloud Instance</h3>
                     <p style="font-size: 14px; color: #64748b; line-height: 22px;">
                         Dedicated AWS or DigitalOcean virtual private cloud (VPC) isolated solely for your organization with custom domain mapping and SSO integration.
@@ -227,8 +227,8 @@
             </div>
 
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="p-4 rounded shadow-sm h-100 bg-white" style="border: 1px solid #e2e8f0; border-top: 4px solid #fb9506;">
-                    <div class="icon mb-3" style="font-size: 34px; color: #fb9506;"><i class="fas fa-code-branch"></i></div>
+                <div class="p-4 rounded shadow-sm h-100 bg-white" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279;">
+                    <div class="icon mb-3" style="font-size: 34px; color: #000279;"><i class="fas fa-code-branch"></i></div>
                     <h3 style="font-size: 19px; font-weight: 700; color: #0f172a; margin-bottom: 10px;">Custom White-Label Build</h3>
                     <p style="font-size: 14px; color: #64748b; line-height: 22px;">
                         Have specific corporate workflows? We customize and white-label any product module to your exact business rules with full source code IP ownership.

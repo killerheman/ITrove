@@ -53,6 +53,19 @@
                         </button>
                     </div>
                 @endif
+                @if($errors->any())
+                    <div class="alert alert-danger alert-dismissible fade show text-left mb-4" role="alert">
+                        <strong><i class="fas fa-exclamation-triangle mr-2"></i> Please fix the following issues:</strong>
+                        <ul class="mb-0 mt-2 pl-3">
+                            @foreach($errors->all() as $error)
+                                <li>{{ $error }}</li>
+                            @endforeach
+                        </ul>
+                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                @endif
 
                 <div class="form-inner p-4 p-md-5 bg-white rounded shadow-sm" style="border: 1px solid #edf2f7;">
                     <form method="post" action="{{ route('quote') }}" id="quote-form" class="default-form">
@@ -60,40 +73,42 @@
                         <div class="row clearfix text-left">
                             <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Your Full Name *</label>
-                                <input type="text" name="name" placeholder="John Doe / Jane Smith" required class="form-control" style="height: 50px;">
+                                <input type="text" name="name" value="{{ old('name') }}" placeholder="John Doe / Jane Smith" required class="form-control" style="height: 50px;">
                             </div>
 
                             <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Business Email *</label>
-                                <input type="email" name="email" placeholder="john@yourcompany.com" required class="form-control" style="height: 50px;">
+                                <input type="email" name="email" value="{{ old('email') }}" placeholder="john@yourcompany.com" required class="form-control" style="height: 50px;">
                             </div>
 
                             <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Phone / WhatsApp with Country Code *</label>
-                                <input type="text" name="phone" required placeholder="+1 (US) / +44 (UK) / +91 (IN)" class="form-control" style="height: 50px;">
+                                <input type="text" name="phone" value="{{ old('phone') }}" required placeholder="+1 (US) / +44 (UK) / +91 (IN)" class="form-control" style="height: 50px;">
                             </div>
 
                             <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Primary Service Needed *</label>
                                 <select class="form-control" name="service" required style="height: 50px;">
-                                    <option value="" selected disabled>Select Core Technology / Service</option>
+                                    <option value="" {{ old('service') ? '' : 'selected' }} disabled>Select Core Technology / Service</option>
                                     @foreach ($services as $service)
-                                        <option value="{{ $service->title }}">{{ $service->title }}</option>
+                                        <option value="{{ $service->title }}" {{ old('service') == $service->title ? 'selected' : '' }}>{{ $service->title }}</option>
                                     @endforeach
-                                    <option value="Dedicated Full-Time Developers">Hire Dedicated Remote Developers</option>
-                                    <option value="Other Bespoke Project">Other Custom Software Build</option>
+                                    <option value="Dedicated Full-Time Developers" {{ old('service') == 'Dedicated Full-Time Developers' ? 'selected' : '' }}>Hire Dedicated Remote Developers</option>
+                                    <option value="Other Bespoke Project" {{ old('service') == 'Other Bespoke Project' ? 'selected' : '' }}>Other Custom Software Build</option>
                                 </select>
                             </div>
 
                             <div class="col-lg-12 col-md-12 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Project Scope, Requirements & Target Launch Date *</label>
-                                <textarea name="description" placeholder="Briefly describe your project goals, key features, target audience, timeline, or current bottlenecks..." required class="form-control" rows="5"></textarea>
+                                <textarea name="description" placeholder="Briefly describe your project goals, key features, target audience, timeline, or current bottlenecks..." required class="form-control" rows="5">{{ old('description') }}</textarea>
                             </div>
+
+                            @include('user.includes.recaptcha', ['id' => 'quote'])
 
                             <div class="col-lg-12 col-md-12 col-sm-12 form-group message-btn text-center mt-3">
                                 <button class="theme-btn btn-seven" type="submit" name="submit-form">Send Quote Request</button>
                                 <p class="mt-2 mb-0 text-muted" style="font-size: 13px;">
-                                    <i class="fas fa-shield-alt text-success mr-1"></i> Strictly Confidential &bull; Signed NDA Guaranteed &bull; DPIIT Recognized Startup (Govt. of India) &bull; Innovation Trove™
+                                    <i class="fas fa-shield-alt text-success mr-1"></i> Strictly Confidential &bull; Signed NDA Guaranteed &bull; Innovation Trove™
                                 </p>
                             </div>
                         </div>

@@ -7,15 +7,15 @@
 
 @section('content')
 <!-- Page Header Banner -->
-<section class="page-title centred" style="background: linear-gradient(135deg, #064e3b 0%, #065f46 60%, #047857 100%);">
+<section class="page-title centred" style="background: linear-gradient(135deg, #000140 0%, #000279 100%);">
     <div class="pattern-layer" style="background-image: url({{ asset('frontend/assets/images/shape/shape-87.png') }}); opacity: 0.15;"></div>
     <div class="auto-container">
         <div class="content-box">
-            <span class="badge badge-pill px-3 py-2 mb-3" style="background: rgba(255,255,255,0.2); color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;">
+            <span class="badge badge-pill px-3 py-2 mb-3" style="background: rgba(255,255,255,0.16); color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; border: 1px solid rgba(255,255,255,0.24);">
                 FLAGSHIP RETAIL &amp; RESTAURANT TECHNOLOGY
             </span>
             <h1 style="font-size: 42px; font-weight: 800; color: #ffffff; margin-bottom: 10px;">ITrove POS</h1>
-            <p style="color: #d1fae5; font-size: 18px; max-width: 750px; margin: 0 auto 20px;">
+            <p style="color: #e2e8f0; font-size: 18px; max-width: 750px; margin: 0 auto 20px;">
                 Lightning-Fast Touchscreen Point of Sale, Smart Inventory &amp; Multi-Outlet Engine for Retailers &amp; Food Businesses.
             </p>
             <ul class="bread-crumb clearfix">
@@ -34,13 +34,13 @@
             <div class="col-lg-6 col-md-12 col-sm-12 mb-4 mb-lg-0">
                 <div class="hero-content pr-lg-4">
                     <div class="d-flex align-items-center mb-3 flex-wrap">
-                        <span class="badge badge-success px-3 py-1 font-weight-bold mr-2 mb-2" style="background: #059669; font-size: 12px;">
+                        <span class="badge px-3 py-1 font-weight-bold mr-2 mb-2" style="background: #000279; color: #ffffff; font-size: 12px;">
                             <i class="fas fa-store mr-1"></i> RETAIL &amp; RESTAURANT
                         </span>
-                        <span class="badge badge-warning text-dark px-2 py-1 font-weight-bold mr-2 mb-2" style="background: #fb9506; color: #ffffff !important; font-size: 12px;">
+                        <span class="badge px-3 py-1 font-weight-bold mr-2 mb-2" style="background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16); font-size: 12px;">
                             <i class="fas fa-bolt mr-1"></i> &lt; 5 SEC CHECKOUT
                         </span>
-                        <span class="badge badge-info px-3 py-1 font-weight-bold mb-2" style="background: #0284c7; font-size: 12px;">
+                        <span class="badge px-3 py-1 font-weight-bold mb-2" style="background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16); font-size: 12px;">
                             <i class="fas fa-wifi mr-1"></i> 100% OFFLINE READY
                         </span>
                     </div>
@@ -56,7 +56,7 @@
                     <div class="row mb-4">
                         <div class="col-sm-6 mb-3">
                             <div class="d-flex align-items-start">
-                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #d1fae5; color: #047857; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
                                     <i class="fas fa-barcode"></i>
                                 </div>
                                 <div>
@@ -68,7 +68,7 @@
 
                         <div class="col-sm-6 mb-3">
                             <div class="d-flex align-items-start">
-                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #e0f2fe; color: #0369a1; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
                                     <i class="fas fa-shield-alt"></i>
                                 </div>
                                 <div>
@@ -80,7 +80,7 @@
 
                         <div class="col-sm-6 mb-3">
                             <div class="d-flex align-items-start">
-                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #fef3c7; color: #b45309; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
                                     <i class="fas fa-utensils"></i>
                                 </div>
                                 <div>
@@ -92,7 +92,7 @@
 
                         <div class="col-sm-6 mb-3">
                             <div class="d-flex align-items-start">
-                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #fee2e2; color: #b91c1c; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
                                     <i class="fas fa-print"></i>
                                 </div>
                                 <div>
@@ -105,10 +105,10 @@
 
                     <!-- Direct Actions -->
                     <div class="d-flex align-items-center flex-wrap pt-2">
-                        <a href="https://itrovepos.com/" target="_blank" rel="noopener noreferrer" class="theme-btn btn-ten mr-3 mb-2" style="background: #059669; border-color: #059669; padding: 12px 28px; font-size: 15px;">
+                        <a href="https://itrovepos.com/" target="_blank" rel="noopener noreferrer" class="theme-btn btn-ten mr-3 mb-2" style="padding: 12px 28px; font-size: 15px;">
                             Launch itrovepos.com <i class="fas fa-external-link-alt ml-1"></i>
                         </a>
-                        <a href="{{ route('get-quote') }}" class="btn btn-outline-dark mb-2 font-weight-bold" style="padding: 11px 24px; font-size: 15px; border-radius: 8px; border: 2px solid #0f172a;">
+                        <a href="{{ route('get-quote') }}" class="btn mb-2 font-weight-bold" style="padding: 11px 24px; font-size: 15px; border-radius: 8px; border: 2px solid #000279; color: #000279; background: transparent;">
                             Request Live POS Demo <i class="fas fa-cash-register ml-1"></i>
                         </a>
                     </div>
@@ -118,19 +118,19 @@
             <!-- Graphic Preview -->
             <div class="col-lg-6 col-md-12 col-sm-12">
                 <div class="product-visual-card shadow-lg rounded" style="border: 1px solid #cbd5e1; background: #0f172a; overflow: hidden; position: relative;">
-                    <div class="mockup-header px-4 py-2 d-flex align-items-center justify-content-between" style="background: #064e3b; color: #ffffff;">
+                    <div class="mockup-header px-4 py-2 d-flex align-items-center justify-content-between" style="background: #000279; color: #ffffff;">
                         <div class="d-flex align-items-center">
-                            <span class="badge badge-pill badge-warning text-dark mr-2" style="font-size: 10px; font-weight: 800;">ACTIVE TERMINAL</span>
+                            <span class="badge badge-pill mr-2" style="font-size: 10px; font-weight: 800; background: rgba(255,255,255,0.16); color: #ffffff; border: 1px solid rgba(255,255,255,0.24);">ACTIVE TERMINAL</span>
                             <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.5px;">itrovepos.com &bull; Counter #01 (Supermarket Mode)</span>
                         </div>
-                        <div style="font-size: 12px; color: #a7f3d0;">
-                            <i class="fas fa-check-circle text-success mr-1"></i> Auto-Synced
+                        <div style="font-size: 12px; color: #cbd5e1;">
+                            <i class="fas fa-check-circle mr-1"></i> Auto-Synced
                         </div>
                     </div>
                     <img src="{{ asset('frontend/assets/images/products/pos-terminal-mockup.svg') }}" alt="ITrove POS Terminal UI Mockup" style="width: 100%; height: auto; display: block;">
-                    <div class="mockup-footer p-3 text-center" style="background: #1e293b; border-top: 1px solid #334155;">
-                        <span style="font-size: 13px; color: #94a3b8; font-weight: 600;">
-                            <i class="fas fa-desktop mr-1 text-success"></i> Compatible with Touch POS, Sunmi, Android POS, Windows &amp; iPad
+                    <div class="mockup-footer p-3 text-center" style="background: #f8fafc; border-top: 1px solid #e2e8f0;">
+                        <span style="font-size: 13px; color: #475569; font-weight: 600;">
+                            <i class="fas fa-desktop mr-1" style="color: #000279;"></i> Compatible with Touch POS, Sunmi, Android POS, Windows &amp; iPad
                         </span>
                     </div>
                 </div>
@@ -140,31 +140,31 @@
 </section>
 
 <!-- Quick Impact Metrics Strip -->
-<section class="py-4" style="background: #022c22; color: #ffffff;">
+<section class="py-4" style="background: #000140; color: #ffffff;">
     <div class="auto-container">
         <div class="row text-center clearfix">
             <div class="col-lg-3 col-md-6 col-sm-6 mb-3 mb-lg-0">
                 <div class="metric-item">
-                    <h3 style="font-size: 36px; font-weight: 800; color: #10b981; margin-bottom: 2px;">&lt; 5s</h3>
-                    <p style="color: #a7f3d0; font-size: 14px; margin: 0;">Average Checkout Duration</p>
+                    <h3 style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 2px;">&lt; 5s</h3>
+                    <p style="color: #cbd5e1; font-size: 14px; margin: 0;">Average Checkout Duration</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6 mb-3 mb-lg-0">
                 <div class="metric-item">
-                    <h3 style="font-size: 36px; font-weight: 800; color: #fb9506; margin-bottom: 2px;">100%</h3>
-                    <p style="color: #a7f3d0; font-size: 14px; margin: 0;">Offline Sales Resiliency</p>
+                    <h3 style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 2px;">100%</h3>
+                    <p style="color: #cbd5e1; font-size: 14px; margin: 0;">Offline Sales Resiliency</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6 mb-3 mb-lg-0">
                 <div class="metric-item">
-                    <h3 style="font-size: 36px; font-weight: 800; color: #38bdf8; margin-bottom: 2px;">0%</h3>
-                    <p style="color: #a7f3d0; font-size: 14px; margin: 0;">Stock Pilferage Discrepancy</p>
+                    <h3 style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 2px;">0%</h3>
+                    <p style="color: #cbd5e1; font-size: 14px; margin: 0;">Stock Pilferage Discrepancy</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6">
                 <div class="metric-item">
-                    <h3 style="font-size: 36px; font-weight: 800; color: #f43f5e; margin-bottom: 2px;">99.9%</h3>
-                    <p style="color: #a7f3d0; font-size: 14px; margin: 0;">Cloud Sync Reliability</p>
+                    <h3 style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 2px;">99.9%</h3>
+                    <p style="color: #cbd5e1; font-size: 14px; margin: 0;">Cloud Sync Reliability</p>
                 </div>
             </div>
         </div>
@@ -175,7 +175,7 @@
 <section class="py-5" style="background: #f8fafc;">
     <div class="auto-container">
         <div class="sec-title style-two centred mb-5">
-            <h5 style="color: #059669; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">ENTERPRISE RETAIL FEATURES</h5>
+            <h5 style="color: #000279; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">ENTERPRISE RETAIL FEATURES</h5>
             <h2 style="font-size: 34px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Built for Intense Retail &amp; Food Service Environments</h2>
             <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
             <p style="max-width: 750px; margin: 0 auto; color: #64748b; font-size: 15px;">
@@ -186,9 +186,9 @@
         <div class="row clearfix">
             <!-- Module 1 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #059669; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #d1fae5; color: #047857; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-tachometer-alt"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">High-Speed Touchscreen Billing</h4>
@@ -206,9 +206,9 @@
 
             <!-- Module 2 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #0284c7; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #e0f2fe; color: #0369a1; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-boxes"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">Multi-Store Inventory &amp; Expiry</h4>
@@ -226,9 +226,9 @@
 
             <!-- Module 3 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #f59e0b; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #fef3c7; color: #b45309; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-utensils"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">Restaurant KOT &amp; Table Orders</h4>
@@ -246,9 +246,9 @@
 
             <!-- Module 4 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #10b981; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #dcfce7; color: #15803d; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fab fa-whatsapp"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">WhatsApp Digital Receipts</h4>
@@ -266,9 +266,9 @@
 
             <!-- Module 5 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #8b5cf6; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #ede9fe; color: #6d28d9; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-heart"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">Customer Loyalty &amp; CRM</h4>
@@ -286,9 +286,9 @@
 
             <!-- Module 6 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #ef4444; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #fee2e2; color: #b91c1c; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-chart-pie"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">Real-Time Mobile HQ Reports</h4>
@@ -311,7 +311,7 @@
 <section class="py-5" style="background: #ffffff; border-bottom: 1px solid #e2e8f0;">
     <div class="auto-container">
         <div class="sec-title style-two centred mb-5">
-            <h5 style="color: #059669; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">DEVICE FREEDOM</h5>
+            <h5 style="color: #000279; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">DEVICE FREEDOM</h5>
             <h2 style="font-size: 32px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Works with the Hardware You Already Own</h2>
             <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
             <p style="max-width: 700px; margin: 0 auto; color: #64748b; font-size: 15px;">
@@ -322,28 +322,28 @@
         <div class="row clearfix text-center">
             <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
                 <div class="p-4 border rounded shadow-sm h-100 bg-light">
-                    <div class="mb-3" style="font-size: 36px; color: #059669;"><i class="fas fa-desktop"></i></div>
+                    <div class="mb-3" style="font-size: 36px; color: #000279;"><i class="fas fa-desktop"></i></div>
                     <h5 style="font-weight: 700; color: #0f172a;">Windows PC &amp; All-in-One</h5>
                     <p style="font-size: 13px; color: #64748b; margin: 0;">Any Windows 10/11 desktop, laptop, or dual-screen touch terminal.</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
                 <div class="p-4 border rounded shadow-sm h-100 bg-light">
-                    <div class="mb-3" style="font-size: 36px; color: #0284c7;"><i class="fas fa-tablet-alt"></i></div>
+                    <div class="mb-3" style="font-size: 36px; color: #000279;"><i class="fas fa-tablet-alt"></i></div>
                     <h5 style="font-weight: 700; color: #0f172a;">Android POS &amp; Sunmi</h5>
                     <p style="font-size: 13px; color: #64748b; margin: 0;">Dedicated handheld smart terminals (Sunmi, PineLabs, iMin, etc.).</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
                 <div class="p-4 border rounded shadow-sm h-100 bg-light">
-                    <div class="mb-3" style="font-size: 36px; color: #f59e0b;"><i class="fas fa-print"></i></div>
+                    <div class="mb-3" style="font-size: 36px; color: #000279;"><i class="fas fa-print"></i></div>
                     <h5 style="font-weight: 700; color: #0f172a;">Thermal Printers</h5>
                     <p style="font-size: 13px; color: #64748b; margin: 0;">USB, Bluetooth, Wi-Fi, and LAN thermal receipt printers (2-inch &amp; 3-inch).</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
                 <div class="p-4 border rounded shadow-sm h-100 bg-light">
-                    <div class="mb-3" style="font-size: 36px; color: #8b5cf6;"><i class="fas fa-weight"></i></div>
+                    <div class="mb-3" style="font-size: 36px; color: #000279;"><i class="fas fa-weight"></i></div>
                     <h5 style="font-weight: 700; color: #0f172a;">Weighing Scale &amp; Drawer</h5>
                     <p style="font-size: 13px; color: #64748b; margin: 0;">Electronic RS-232 weighing scale sync &amp; RJ11 cash drawer trigger.</p>
                 </div>
@@ -356,7 +356,7 @@
 <section class="py-5" style="background: #f8fafc;">
     <div class="auto-container">
         <div class="sec-title style-two centred mb-5">
-            <h5 style="color: #059669; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">FREQUENTLY ASKED QUESTIONS</h5>
+            <h5 style="color: #000279; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">FREQUENTLY ASKED QUESTIONS</h5>
             <h2 style="font-size: 32px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Got Questions About ITrove POS?</h2>
             <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
         </div>
@@ -418,19 +418,19 @@
 </section>
 
 <!-- Direct CTA Banner -->
-<section class="py-5" style="background: linear-gradient(135deg, #064e3b 0%, #065f46 100%); color: #ffffff;">
+<section class="py-5" style="background: linear-gradient(135deg, #000140 0%, #000279 100%); color: #ffffff;">
     <div class="auto-container text-center py-4">
-        <span class="badge badge-pill px-3 py-2 mb-3" style="background: rgba(255,255,255,0.2); color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 1px;">
+        <span class="badge badge-pill px-3 py-2 mb-3" style="background: rgba(255,255,255,0.16); color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 1px; border: 1px solid rgba(255,255,255,0.24);">
             START BILLING SMARTER
         </span>
         <h2 style="font-size: 34px; font-weight: 800; color: #ffffff; margin-bottom: 15px;">
             Ready to Upgrade Your Retail or Food Service Billing?
         </h2>
-        <p style="font-size: 16px; color: #a7f3d0; max-width: 650px; margin: 0 auto 30px;">
+        <p style="font-size: 16px; color: #cbd5e1; max-width: 650px; margin: 0 auto 30px;">
             Visit our live platform at <strong class="text-white">itrovepos.com</strong> or schedule a live interactive terminal demonstration for your store staff.
         </p>
         <div class="d-flex justify-content-center flex-wrap">
-            <a href="https://itrovepos.com/" target="_blank" rel="noopener noreferrer" class="theme-btn btn-ten mr-3 mb-2" style="background: #fb9506; border-color: #fb9506; color: #ffffff; padding: 12px 30px;">
+            <a href="https://itrovepos.com/" target="_blank" rel="noopener noreferrer" class="theme-btn btn-ten mr-3 mb-2" style="padding: 12px 30px;">
                 Visit itrovepos.com <i class="fas fa-external-link-alt ml-1"></i>
             </a>
             <a href="{{ route('get-quote') }}" class="btn btn-outline-light mb-2 font-weight-bold" style="padding: 11px 26px; font-size: 15px; border-radius: 8px;">

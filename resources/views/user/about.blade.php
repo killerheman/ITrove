@@ -1,8 +1,8 @@
 @extends('user.includes.master')
 
-@section('meta_title', 'About Us | DPIIT Recognized Startup & Software Engineering - Innovation Trove™')
-@section('meta_keywords', 'about innovation trove, software development company, bespoke software engineers, offshore IT agency India, agile developers for hire, global software team, DPIIT recognized startup, trademark applied')
-@section('meta_description', 'Learn about Innovation Trove™: a DPIIT recognized startup (Govt. of India) and agile software engineering partner delivering custom software, SaaS web apps, enterprise ERPs, and dedicated developer teams to clients in USA, UK, Europe, and India.')
+@section('meta_title', 'About Us | Custom Software Engineering - Innovation Trove™')
+@section('meta_keywords', 'about innovation trove, software development company, bespoke software engineers, offshore IT agency India, agile developers for hire, global software team, custom software agency')
+@section('meta_description', 'Learn about Innovation Trove™: an agile software engineering partner delivering custom software, SaaS web apps, enterprise ERPs, and dedicated developer teams to clients in USA, UK, Europe, and India.')
 @section('title', 'About Innovation Trove™')
 
 @section('content')
@@ -37,12 +37,12 @@
                     <div class="content-box">
                         <div class="sec-title style-two">
                             <h5>WHO WE ARE</h5>
-                            <h3>Engineering Digital Excellence as a Recognized Technology Startup</h3>
+                            <h3>Engineering Digital Excellence for Global Businesses</h3>
                             <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
                         </div>
                         <div class="text">
                             <p style="font-size: 16px; line-height: 28px; color: #555;">
-                                <strong>Innovation Trove™ (ITrove)</strong> is an officially recognized startup under the <strong>Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce &amp; Industry, Government of India</strong>. We operate as a full-lifecycle custom software development company and digital engineering partner for visionary organizations worldwide.
+                                <strong>Innovation Trove™ (ITrove)</strong> operates as a full-lifecycle custom software development company and digital engineering partner for visionary organizations worldwide.
                             </p>
                             <p style="font-size: 15px; line-height: 26px; color: #666;">
                                 Serving startups, scale-ups, and established enterprises across <strong>North America, the United Kingdom, Europe, and India</strong>, we combine deep technical craft with agile methodologies to deliver software that accelerates revenue, eliminates operational bottlenecks, and delights end users.
@@ -161,98 +161,6 @@
     </div>
 </section>
 <!-- chooseus-style-three end -->
-
-<!-- Corporate Credentials & Accreditations (About Page) -->
-<section class="corporate-credentials-showcase py-5" style="background: #ffffff; border-top: 1px solid #edf2f7; border-bottom: 1px solid #edf2f7; position: relative;">
-    <div class="auto-container">
-        <div class="sec-title style-two centred mb-4">
-            <h5 style="color: #fb9506; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">GOVERNMENT RECOGNITION &amp; GOVERNANCE</h5>
-            <h2 style="font-size: 32px; font-weight: 800; color: #000279; margin-bottom: 8px;">Accreditations, Trademark &amp; Client Trust Guarantee</h2>
-            <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
-            <p style="max-width: 780px; margin: 0 auto; color: #64748b; font-size: 15px;">
-                Operating with institutional legitimacy gives our global clients total peace of mind. We are proud to be an officially recognized startup with registered intellectual property and rigorous corporate compliance.
-            </p>
-        </div>
-
-        <div class="row clearfix align-items-stretch">
-            <!-- Card 1: DPIIT Recognized Startup -->
-            <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
-                <div class="trust-credential-card wow fadeInUp animated" data-wow-delay="0ms">
-                    <div>
-                        <div class="badge-icon-wrap">
-                            <img src="{{ asset('frontend/assets/images/trust/dpiit-startup-seal.svg') }}" alt="DPIIT Recognized Startup Seal" style="width: 100%; height: 100%;">
-                        </div>
-                        <span class="authority-sub">Govt. of India Certified</span>
-                        <h4>DPIIT Recognized Startup</h4>
-                        <p>Certified under the Startup India initiative by the Department for Promotion of Industry and Internal Trade, Ministry of Commerce &amp; Industry.</p>
-                    </div>
-                    <div>
-                        <button type="button" class="verify-link" data-toggle="modal" data-target="#corporateCredentialsModal">
-                            Verify Certificate Details <i class="fas fa-arrow-right ml-1"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 2: Innovation Trove Trademark -->
-            <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
-                <div class="trust-credential-card wow fadeInUp animated" data-wow-delay="150ms">
-                    <div>
-                        <div class="badge-icon-wrap">
-                            <img src="{{ asset('frontend/assets/images/trust/trademark-seal.svg') }}" alt="Innovation Trove Trademark Seal" style="width: 100%; height: 100%;">
-                        </div>
-                        <span class="authority-sub">Class 42 • Software Engineering</span>
-                        <h4>Innovation Trove™ Brand</h4>
-                        <p>Registered Trademark Applied brand with Controller General of Patents, Designs and Trade Marks (CGPDTM) ensuring legally protected IP rights.</p>
-                    </div>
-                    <div>
-                        <button type="button" class="verify-link" data-toggle="modal" data-target="#corporateCredentialsModal">
-                            View TM Protection Scope <i class="fas fa-arrow-right ml-1"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 3: 100% Client IP & NDA -->
-            <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
-                <div class="trust-credential-card wow fadeInUp animated" data-wow-delay="300ms">
-                    <div>
-                        <div class="badge-icon-wrap">
-                            <img src="{{ asset('frontend/assets/images/trust/ip-guarantee-seal.svg') }}" alt="100% IP Security Seal" style="width: 100%; height: 100%;">
-                        </div>
-                        <span class="authority-sub">Zero Vendor Lock-in</span>
-                        <h4>100% Client Code Ownership</h4>
-                        <p>Mutual international NDAs executed before project kickoff. All source code, Git repositories, and architecture diagrams transfer to client upon milestone settlement.</p>
-                    </div>
-                    <div>
-                        <a href="{{ route('contact') }}" class="verify-link">
-                            Request Mutual NDA <i class="fas fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 4: Incorporated LLP & Compliance -->
-            <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
-                <div class="trust-credential-card wow fadeInUp animated" data-wow-delay="450ms">
-                    <div>
-                        <div class="badge-icon-wrap">
-                            <img src="{{ asset('frontend/assets/images/trust/corporate-llp-seal.svg') }}" alt="Incorporated LLP Seal" style="width: 100%; height: 100%;">
-                        </div>
-                        <span class="authority-sub">MCA &amp; Tax Compliant</span>
-                        <h4>Incorporated Enterprise</h4>
-                        <p>Registered Limited Liability Partnership (LLP) with active GSTIN, audited financials, and statutory cross-border remittance acceptance (USD, GBP, EUR).</p>
-                    </div>
-                    <div>
-                        <button type="button" class="verify-link" data-toggle="modal" data-target="#corporateCredentialsModal">
-                            View Entity Credentials <i class="fas fa-arrow-right ml-1"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 
 <!-- funfact-section (Verifiable Company Stats) -->
 <section class="funfact-section py-5">

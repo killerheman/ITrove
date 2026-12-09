@@ -7,8 +7,8 @@
 
 @php
     $defaultTitle = 'Innovation Trove™ | Custom Software & Web Application Development Company';
-    $defaultDesc = 'Innovation Trove™ is a DPIIT recognized startup (Govt. of India) and premier custom software development company. We deliver scalable bespoke software, mobile apps, SaaS platforms, and dedicated developer teams for clients across the USA, UK, Europe, and India.';
-    $defaultKeywords = 'custom software development company, bespoke software solutions, web application development, SaaS development, mobile app development, hire dedicated developers, offshore IT partner India, Laravel React agency, DPIIT recognized startup';
+    $defaultDesc = 'Innovation Trove™ is a premier custom software development company. We deliver scalable bespoke software, mobile apps, SaaS platforms, and dedicated developer teams for clients across the USA, UK, Europe, and India.';
+    $defaultKeywords = 'custom software development company, bespoke software solutions, web application development, SaaS development, mobile app development, hire dedicated developers, offshore IT partner India, Laravel React agency';
     $metaTitle = View::hasSection('meta_title') ? View::getSection('meta_title') : $defaultTitle;
     $metaDesc = View::hasSection('meta_description') ? View::getSection('meta_description') : $defaultDesc;
     $metaKeywords = View::hasSection('meta_keywords') ? View::getSection('meta_keywords') : $defaultKeywords;
@@ -79,12 +79,11 @@
       "name": "Innovation Trove™",
       "legalName": "Innovation Trove LLP",
       "alternateName": ["Innovation Trove", "ITrove"],
-      "award": "DPIIT Recognized Startup - Ministry of Commerce and Industry, Government of India",
       "url": "https://innovationtrove.in/",
       "logo": "{{ asset('frontend/assets/images/logo/logo.png') }}",
       "email": ["info@innovationtrove.in", "innovationtrove@gmail.com"],
       "telephone": ["+91-9648061515", "+91-9648471515", "+975-17126364"],
-      "description": "Global custom software development, web applications, SaaS platforms, and dedicated engineering team services. A DPIIT recognized startup and trademark-applied brand.",
+      "description": "Global custom software development, web applications, SaaS platforms, and dedicated engineering team services.",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=100089113158762",
         "https://www.instagram.com/innovationtrove/",

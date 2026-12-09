@@ -7,15 +7,15 @@
 
 @section('content')
 <!-- Page Header Banner -->
-<section class="page-title centred" style="background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 60%, #2563eb 100%);">
+<section class="page-title centred" style="background: linear-gradient(135deg, #000140 0%, #000279 100%);">
     <div class="pattern-layer" style="background-image: url({{ asset('frontend/assets/images/shape/shape-87.png') }}); opacity: 0.15;"></div>
     <div class="auto-container">
         <div class="content-box">
-            <span class="badge badge-pill px-3 py-2 mb-3" style="background: rgba(255,255,255,0.2); color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;">
+            <span class="badge badge-pill px-3 py-2 mb-3" style="background: rgba(255,255,255,0.16); color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; border: 1px solid rgba(255,255,255,0.24);">
                 FLAGSHIP FINTECH &bull; CLOUD ACCOUNTING SUITE
             </span>
             <h1 style="font-size: 42px; font-weight: 800; color: #ffffff; margin-bottom: 10px;">ITrove Bill</h1>
-            <p style="color: #dbeafe; font-size: 18px; max-width: 750px; margin: 0 auto 20px;">
+            <p style="color: #e2e8f0; font-size: 18px; max-width: 750px; margin: 0 auto 20px;">
                 The Effortless GST Invoicing, E-Way Bill &amp; Financial Ledger Platform for Modern Indian Enterprises &amp; Global Agencies.
             </p>
             <ul class="bread-crumb clearfix">
@@ -34,13 +34,13 @@
             <div class="col-lg-6 col-md-12 col-sm-12 mb-4 mb-lg-0">
                 <div class="hero-content pr-lg-4">
                     <div class="d-flex align-items-center mb-3 flex-wrap">
-                        <span class="badge badge-primary px-3 py-1 font-weight-bold mr-2 mb-2" style="background: #2563eb; font-size: 12px;">
+                        <span class="badge px-3 py-1 font-weight-bold mr-2 mb-2" style="background: #000279; color: #ffffff; font-size: 12px;">
                             <i class="fas fa-file-invoice mr-1"></i> GST &amp; ACCOUNTING
                         </span>
-                        <span class="badge badge-success px-3 py-1 font-weight-bold mr-2 mb-2" style="background: #10b981; font-size: 12px;">
+                        <span class="badge px-3 py-1 font-weight-bold mr-2 mb-2" style="background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16); font-size: 12px;">
                             <i class="fas fa-qrcode mr-1"></i> DYNAMIC UPI QR
                         </span>
-                        <span class="badge badge-warning text-dark px-2 py-1 font-weight-bold mb-2" style="background: #fb9506; color: #ffffff !important; font-size: 12px;">
+                        <span class="badge px-3 py-1 font-weight-bold mb-2" style="background: #eef0ff; color: #000279; border: 1px solid rgba(0, 2, 121, 0.16); font-size: 12px;">
                             <i class="fas fa-truck mr-1"></i> NIC E-WAY BILL READY
                         </span>
                     </div>
@@ -56,7 +56,7 @@
                     <div class="row mb-4">
                         <div class="col-sm-6 mb-3">
                             <div class="d-flex align-items-start">
-                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #dbeafe; color: #1d4ed8; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
                                     <i class="fas fa-receipt"></i>
                                 </div>
                                 <div>
@@ -68,7 +68,7 @@
 
                         <div class="col-sm-6 mb-3">
                             <div class="d-flex align-items-start">
-                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #dcfce7; color: #15803d; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
                                     <i class="fab fa-whatsapp"></i>
                                 </div>
                                 <div>
@@ -80,7 +80,7 @@
 
                         <div class="col-sm-6 mb-3">
                             <div class="d-flex align-items-start">
-                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #fef3c7; color: #b45309; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
                                     <i class="fas fa-shield-alt"></i>
                                 </div>
                                 <div>
@@ -92,7 +92,7 @@
 
                         <div class="col-sm-6 mb-3">
                             <div class="d-flex align-items-start">
-                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #ede9fe; color: #6d28d9; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+                                <div class="icon-circle mr-3" style="width: 36px; height: 36px; border-radius: 50%; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
                                     <i class="fas fa-globe"></i>
                                 </div>
                                 <div>
@@ -105,10 +105,10 @@
 
                     <!-- Direct Actions -->
                     <div class="d-flex align-items-center flex-wrap pt-2">
-                        <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" class="theme-btn btn-ten mr-3 mb-2" style="background: #2563eb; border-color: #2563eb; padding: 12px 28px; font-size: 15px;">
+                        <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" class="theme-btn btn-ten mr-3 mb-2" style="padding: 12px 28px; font-size: 15px;">
                             Launch itrovebill.com <i class="fas fa-external-link-alt ml-1"></i>
                         </a>
-                        <a href="{{ route('get-quote') }}" class="btn btn-outline-dark mb-2 font-weight-bold" style="padding: 11px 24px; font-size: 15px; border-radius: 8px; border: 2px solid #0f172a;">
+                        <a href="{{ route('get-quote') }}" class="btn mb-2 font-weight-bold" style="padding: 11px 24px; font-size: 15px; border-radius: 8px; border: 2px solid #000279; color: #000279; background: transparent;">
                             Request Free Accounting Demo <i class="fas fa-chart-line ml-1"></i>
                         </a>
                     </div>
@@ -118,19 +118,19 @@
             <!-- Graphic Preview -->
             <div class="col-lg-6 col-md-12 col-sm-12">
                 <div class="product-visual-card shadow-lg rounded" style="border: 1px solid #cbd5e1; background: #ffffff; overflow: hidden; position: relative;">
-                    <div class="mockup-header px-4 py-2 d-flex align-items-center justify-content-between" style="background: #1e3a8a; color: #ffffff;">
+                    <div class="mockup-header px-4 py-2 d-flex align-items-center justify-content-between" style="background: #000279; color: #ffffff;">
                         <div class="d-flex align-items-center">
-                            <span class="badge badge-pill badge-success mr-2" style="font-size: 10px; font-weight: 800;">GST VERIFIED</span>
+                            <span class="badge badge-pill mr-2" style="font-size: 10px; font-weight: 800; background: rgba(255,255,255,0.16); color: #ffffff; border: 1px solid rgba(255,255,255,0.24);">GST VERIFIED</span>
                             <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.5px;">itrovebill.com &bull; Enterprise Tax Document Engine</span>
                         </div>
-                        <div style="font-size: 12px; color: #bfdbfe;">
-                            <i class="fas fa-check-double text-success mr-1"></i> NIC API Connected
+                        <div style="font-size: 12px; color: #cbd5e1;">
+                            <i class="fas fa-check-double mr-1"></i> NIC API Connected
                         </div>
                     </div>
                     <img src="{{ asset('frontend/assets/images/products/bill-invoice-mockup.svg') }}" alt="ITrove Bill GST Invoice UI Mockup" style="width: 100%; height: auto; display: block;">
                     <div class="mockup-footer p-3 text-center" style="background: #f8fafc; border-top: 1px solid #e2e8f0;">
                         <span style="font-size: 13px; color: #475569; font-weight: 600;">
-                            <i class="fas fa-file-pdf mr-1 text-danger"></i> High-Resolution Vector PDF Invoices with Dynamic UPI QR Code
+                            <i class="fas fa-file-pdf mr-1" style="color: #000279;"></i> High-Resolution Vector PDF Invoices with Dynamic UPI QR Code
                         </span>
                     </div>
                 </div>
@@ -140,30 +140,30 @@
 </section>
 
 <!-- Quick Impact Metrics Strip -->
-<section class="py-4" style="background: #0f172a; color: #ffffff;">
+<section class="py-4" style="background: #000140; color: #ffffff;">
     <div class="auto-container">
         <div class="row text-center clearfix">
             <div class="col-lg-3 col-md-6 col-sm-6 mb-3 mb-lg-0">
                 <div class="metric-item">
-                    <h3 style="font-size: 36px; font-weight: 800; color: #38bdf8; margin-bottom: 2px;">15s</h3>
+                    <h3 style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 2px;">15s</h3>
                     <p style="color: #cbd5e1; font-size: 14px; margin: 0;">Average Invoice Creation Time</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6 mb-3 mb-lg-0">
                 <div class="metric-item">
-                    <h3 style="font-size: 36px; font-weight: 800; color: #10b981; margin-bottom: 2px;">3x</h3>
+                    <h3 style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 2px;">3x</h3>
                     <p style="color: #cbd5e1; font-size: 14px; margin: 0;">Faster Receivables Collection</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6 mb-3 mb-lg-0">
                 <div class="metric-item">
-                    <h3 style="font-size: 36px; font-weight: 800; color: #fb9506; margin-bottom: 2px;">100%</h3>
+                    <h3 style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 2px;">100%</h3>
                     <p style="color: #cbd5e1; font-size: 14px; margin: 0;">GST Portal &amp; IRN Compliant</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6">
                 <div class="metric-item">
-                    <h3 style="font-size: 36px; font-weight: 800; color: #a855f7; margin-bottom: 2px;">0%</h3>
+                    <h3 style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 2px;">0%</h3>
                     <p style="color: #cbd5e1; font-size: 14px; margin: 0;">Manual Math Errors</p>
                 </div>
             </div>
@@ -175,7 +175,7 @@
 <section class="py-5" style="background: #f8fafc;">
     <div class="auto-container">
         <div class="sec-title style-two centred mb-5">
-            <h5 style="color: #2563eb; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">FINANCIAL CLOUD CAPABILITIES</h5>
+            <h5 style="color: #000279; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">FINANCIAL CLOUD CAPABILITIES</h5>
             <h2 style="font-size: 34px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Everything Modern Businesses Need to Bill &amp; Reconcile</h2>
             <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
             <p style="max-width: 750px; margin: 0 auto; color: #64748b; font-size: 15px;">
@@ -186,9 +186,9 @@
         <div class="row clearfix">
             <!-- Module 1 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #2563eb; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #dbeafe; color: #1d4ed8; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-file-invoice"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">GST-Compliant Invoicing</h4>
@@ -206,9 +206,9 @@
 
             <!-- Module 2 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #10b981; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #dcfce7; color: #15803d; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-qrcode"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">Dynamic UPI QR Code on Invoices</h4>
@@ -226,9 +226,9 @@
 
             <!-- Module 3 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #fb9506; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #fef3c7; color: #b45309; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-truck-loading"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">NIC E-Way Bill &amp; E-Invoicing (IRN)</h4>
@@ -246,9 +246,9 @@
 
             <!-- Module 4 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #8b5cf6; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #ede9fe; color: #6d28d9; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-book"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">Party Ledgers &amp; Age-wise Aging</h4>
@@ -266,9 +266,9 @@
 
             <!-- Module 5 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #06b6d4; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #cffafe; color: #0e7490; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-file-contract"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">Quotations &amp; Delivery Challans</h4>
@@ -286,9 +286,9 @@
 
             <!-- Module 6 -->
             <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
-                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #ef4444; transition: transform 0.2s ease;">
+                <div class="module-card p-4 rounded shadow-sm bg-white h-100" style="border: 1px solid #e2e8f0; border-top: 4px solid #000279; transition: transform 0.2s ease;">
                     <div class="d-flex align-items-center mb-3">
-                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #fee2e2; color: #b91c1c; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
+                        <div style="width: 44px; height: 44px; border-radius: 8px; background: #eef0ff; color: #000279; display: flex; align-items: center; justify-content: center; font-size: 20px;" class="mr-3">
                             <i class="fas fa-calculator"></i>
                         </div>
                         <h4 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">GSTR-1, GSTR-3B &amp; CA Reports</h4>
@@ -311,7 +311,7 @@
 <section class="py-5" style="background: #ffffff; border-bottom: 1px solid #e2e8f0;">
     <div class="auto-container">
         <div class="sec-title style-two centred mb-5">
-            <h5 style="color: #2563eb; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">FREQUENTLY ASKED QUESTIONS</h5>
+            <h5 style="color: #000279; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">FREQUENTLY ASKED QUESTIONS</h5>
             <h2 style="font-size: 32px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Got Questions About ITrove Bill?</h2>
             <div class="divider" style="background-image: url({{ asset('frontend/assets/images/icons/divider-1.png') }});"></div>
         </div>
@@ -373,19 +373,19 @@
 </section>
 
 <!-- Direct CTA Banner -->
-<section class="py-5" style="background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%); color: #ffffff;">
+<section class="py-5" style="background: linear-gradient(135deg, #000140 0%, #000279 100%); color: #ffffff;">
     <div class="auto-container text-center py-4">
-        <span class="badge badge-pill px-3 py-2 mb-3" style="background: rgba(255,255,255,0.2); color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 1px;">
+        <span class="badge badge-pill px-3 py-2 mb-3" style="background: rgba(255,255,255,0.16); color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 1px; border: 1px solid rgba(255,255,255,0.24);">
             ELEVATE YOUR BUSINESS INVOICING
         </span>
         <h2 style="font-size: 34px; font-weight: 800; color: #ffffff; margin-bottom: 15px;">
             Ready to Experience ITrove Bill Live?
         </h2>
-        <p style="font-size: 16px; color: #dbeafe; max-width: 650px; margin: 0 auto 30px;">
+        <p style="font-size: 16px; color: #cbd5e1; max-width: 650px; margin: 0 auto 30px;">
             Visit our live platform at <strong class="text-white">itrovebill.com</strong> or schedule a free 1-on-1 walkthrough with our financial software experts.
         </p>
         <div class="d-flex justify-content-center flex-wrap">
-            <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" class="theme-btn btn-ten mr-3 mb-2" style="background: #fb9506; border-color: #fb9506; color: #ffffff; padding: 12px 30px;">
+            <a href="https://itrovebill.com/" target="_blank" rel="noopener noreferrer" class="theme-btn btn-ten mr-3 mb-2" style="padding: 12px 30px;">
                 Visit itrovebill.com <i class="fas fa-external-link-alt ml-1"></i>
             </a>
             <a href="{{ route('get-quote') }}" class="btn btn-outline-light mb-2 font-weight-bold" style="padding: 11px 26px; font-size: 15px; border-radius: 8px;">

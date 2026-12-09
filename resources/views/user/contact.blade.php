@@ -53,6 +53,19 @@
                         </button>
                     </div>
                 @endif
+                @if($errors->any())
+                    <div class="alert alert-danger alert-dismissible fade show text-left mb-4" role="alert">
+                        <strong><i class="fas fa-exclamation-triangle mr-2"></i> Please fix the following issues:</strong>
+                        <ul class="mb-0 mt-2 pl-3">
+                            @foreach($errors->all() as $error)
+                                <li>{{ $error }}</li>
+                            @endforeach
+                        </ul>
+                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                @endif
 
                 <div class="form-inner p-4 p-md-5 bg-white rounded shadow-sm" style="border: 1px solid #edf2f7;">
                     <form method="post" action="{{ route('enquiry') }}" id="contact-form" class="default-form">
@@ -60,28 +73,30 @@
                         <div class="row clearfix text-left">
                             <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Your Full Name *</label>
-                                <input type="text" name="name" placeholder="e.g. John Doe / Rahul Sharma" required class="form-control" style="height: 50px;">
+                                <input type="text" name="name" value="{{ old('name') }}" placeholder="e.g. John Doe / Rahul Sharma" required class="form-control" style="height: 50px;">
                             </div>
 
                             <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Official Business Email *</label>
-                                <input type="email" name="email" placeholder="name@company.com" required class="form-control" style="height: 50px;">
+                                <input type="email" name="email" value="{{ old('email') }}" placeholder="name@company.com" required class="form-control" style="height: 50px;">
                             </div>
 
                             <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Phone / WhatsApp Number *</label>
-                                <input type="text" name="phone" required placeholder="+1 (US) or +91 (IN) Phone Number" class="form-control" style="height: 50px;">
+                                <input type="text" name="phone" value="{{ old('phone') }}" required placeholder="+1 (US) or +91 (IN) Phone Number" class="form-control" style="height: 50px;">
                             </div>
 
                             <div class="col-lg-6 col-md-6 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">What Are You Looking For? *</label>
-                                <input type="text" name="subject" required placeholder="e.g. Custom Web App / Dedicated Developers" class="form-control" style="height: 50px;">
+                                <input type="text" name="subject" value="{{ old('subject') }}" required placeholder="e.g. Custom Web App / Dedicated Developers" class="form-control" style="height: 50px;">
                             </div>
 
                             <div class="col-lg-12 col-md-12 col-sm-12 form-group">
                                 <label style="font-weight: 600; color: #333; font-size: 14px;">Project Details & Scope *</label>
-                                <textarea name="message" placeholder="Describe your business problem, target audience, timeline, or preferred technology stack..." required class="form-control" rows="5"></textarea>
+                                <textarea name="message" placeholder="Describe your business problem, target audience, timeline, or preferred technology stack..." required class="form-control" rows="5">{{ old('message') }}</textarea>
                             </div>
+
+                            @include('user.includes.recaptcha', ['id' => 'contact'])
 
                             <div class="col-lg-12 col-md-12 col-sm-12 form-group message-btn text-center mt-3">
                                 <button class="theme-btn btn-seven" type="submit" name="submit-form">Send Message</button>
